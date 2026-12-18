@@ -1,0 +1,10 @@
+{
+  "tool": "Built-in image_gen",
+  "intent": "Edit supplied image1 into a clean court plate for standalone animation previews only",
+  "sourceReference": "hinata-reference-1.png",
+  "generatedOriginal": "/Users/kanhgupt/.codex/generated_images/01a1a61c-8499-7fe3-ab51-ba46feb3ce3d/exec-ab562714-aa1e-4d31-be84-3027795d104e.png",
+  "projectFile": "MacApp/docs/assets/hinata-reference-1.35/CourtPlate.png",
+  "sha256": "76d2f84384ba56e459e696195842a2521766e3692f9498454078f73e3d5af351",
+  "runtimeResource": false,
+  "prompt": "Remove only the rear-view player, ball and their shadow; reconstruct occluded court; preserve warm anime court composition, perspective grid and both diagonal white boundaries; opaque empty court, no new objects."
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Mac Beats isolated browser panel fixture</title>
+<style>
+  html,body{margin:0;background:#08080b;color:#eee;font:13px system-ui}
+  nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:12px 16px}
+  nav label{display:flex;gap:6px;align-items:center}
+  button,select,input{background:#24222b;border:1px solid #575060;color:#eee;border-radius:6px;padding:6px 8px;font:inherit}
+  input[type=number]{width:70px}input[type=range]{width:130px}output{min-width:38px}
+  #viewport{margin:0 16px 16px;width:480px;height:580px;overflow:hidden;border:1px solid #67616f;border-radius:12px;resize:both;min-width:190px;min-height:160px;background:var(--fixture-canvas,#192c3c)}
+  ytmusic-tab-renderer{display:block;width:100%;min-height:100%}video{display:none}
+</style>
+<nav>
+  <span>Original fixture text · no network/audio</span>
+  <button data-width="240" data-height="240">240 × 240</button>
+  <button data-width="480" data-height="580">480 × 580</button>
+  <button data-width="760" data-height="760">760 × 760</button>
+  <button data-width="980" data-height="320">980 × 320</button>
+  <label>Width <input id="panel-width" type="number" min="190" max="1400" value="480"></label>
+  <label>Height <input id="panel-height" type="number" min="160" max="1000" value="580"></label>
+  <label>Parent canvas <select id="canvas"><option value="blue">YouTube blue</option><option value="purple">Album purple</option><option value="brown">Album brown</option><option value="dark">YouTube dark</option><option value="checker">Transparency grid</option></select></label>
+</nav>
+<nav>
+  <label>Style <select id="style"></select></label>
+  <label>Text <select id="text"><option value="phrases">Short phrases</option><option value="long">Long original line</option><option value="japanese">Japanese / English</option><option value="japanese-long">Long Japanese line</option></select></label>
+  <label>Timing <select id="timing"><option value="word">Word timed</option><option value="line">Native whole-line cues</option><option value="untimed">Native untimed</option></select></label>
+  <label>Position <input id="position" type="range" min="0" max="40" step="0.05" value="3.55"><output id="position-value">3.55s</output></label>
+  <button id="play">Play motion</button><button id="capture">Settle snapshot</button>
+  <label>Composition <select id="composition"><option>1</option><option>2</option><option selected>3</option></select></label>
+  <label>Art pass <select id="refinement"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option selected>10</option></select></label>
+  <label>Iteration <select id="iteration"><option>1</option><option>2</option><option>3</option><option>4</option><option selected>5</option></select></label>
+</nav>
+<div id="viewport"><ytmusic-tab-renderer page-type="MUSIC_PAGE_TYPE_TRACK_LYRICS"><p>Original native fixture nodes</p></ytmusic-tab-renderer></div>
+<ytmusic-player><video></video></ytmusic-player>
+<script>
+  let visualStyle="Visual",mode="macBeats",revision=0,designIteration=5,styleRefinement=10,compositionIteration=3,timing="word",paused=true;
+  const line=(text,start)=>{const words=text.split(" ").map((text,index)=>({text,start:start+index*.5,end:start+(index+1)*.5}));return{text,start,end:words.at(-1).end,words};};
+  const samples={
+    phrases:[line("Before the painted sunrise",0),line("We dance through the night together",2.5),line("Until the morning light returns",5.5)],
+    long:[line("We follow the silver threads of a very long original sentence through the quiet city while every bright window keeps another small story alive until the morning paints a softer color across our sky",0)],
+    japanese:[line("青い風 Tokyo の朝",0),line("明日へ 君と 走ろう",2.5),line("星の光 また会う 日まで",5.5)],
+    "japanese-long":[line("青い風とTokyoの朝へ走ろう、君と明日の光を探しながら静かな街の空に新しい物語を描いてゆく",0)]
+  };
+  let lines=samples.phrases;
+  const publication=()=>({protocolVersion:1,revision:"fixture-"+revision,mode,mediaId:"original-fixture",title:"Original scene test",artist:"Mac Beats fixture",status:"ready",message:"",source:timing==="untimed"?"YouTube Music · Source: Fixture attribution":"Original fixture",timing,timingOffset:0,style:visualStyle,designIteration,styleRefinement,compositionIteration,palette:["#b7d5ed","#edbd65","#e8e2dc"],createdAt:Date.now()/1000,expiresAt:Date.now()/1000+8,lines:lines.map(item=>timing==="untimed"?{text:item.text,start:0,end:0,words:[]}:timing==="line"?{...item,words:[{text:item.text,start:item.start,end:item.end}]}:item)});
+  globalThis.chrome={runtime:{sendMessage:async message=>{if(message.type==="lyricsPreference"){mode=message.mode;visualStyle=message.style||visualStyle;document.getElementById("style").value=visualStyle;revision++;queueMicrotask(()=>macBeatsLyricsPanel.updatePublication(publication()));}return{ok:true,publication:publication()};}}};
+  const video=document.querySelector("video");video.currentTime=3.55;
+  Object.defineProperty(video,"paused",{get:()=>paused});
+  function refresh(){revision++;macBeatsLyricsPanel.updatePublication(publication());}
+  function setSize(width,height){const panel=document.getElementById("viewport");panel.style.width=width+"px";panel.style.height=height+"px";document.getElementById("panel-width").value=width;document.getElementById("panel-height").value=height;}
+  function setPosition(value){video.currentTime=Number(value);document.getElementById("position").value=value;document.getElementById("position-value").value=Number(value).toFixed(2)+"s";macBeatsLyricsPanel.updatePlayback({connected:true,mediaId:"original-fixture",paused});}
+  for(const button of document.querySelectorAll("button[data-width]"))button.onclick=()=>setSize(Number(button.dataset.width),Number(button.dataset.height));
+  for(const name of ["width","height"])document.getElementById("panel-"+name).onchange=()=>setSize(Math.max(190,Number(document.getElementById("panel-width").value)),Math.max(160,Number(document.getElementById("panel-height").value)));
+  const canvases={blue:"#192c3c",purple:"#35233e",brown:"#463024",dark:"#030303",checker:"repeating-conic-gradient(#253547 0% 25%,#725044 0% 50%) 0 0/32px 32px"};
+  document.getElementById("canvas").onchange=event=>document.getElementById("viewport").style.setProperty("--fixture-canvas",canvases[event.target.value]);
+  document.getElementById("text").onchange=event=>{lines=samples[event.target.value];setPosition(Math.min(video.currentTime,lines.at(-1).end-.1));refresh();};
+  document.getElementById("timing").onchange=event=>{timing=event.target.value;refresh();};
+  document.getElementById("composition").onchange=event=>{compositionIteration=Number(event.target.value);refresh();};
+  document.getElementById("refinement").onchange=event=>{styleRefinement=Number(event.target.value);refresh();};
+  document.getElementById("iteration").onchange=event=>{designIteration=Number(event.target.value);refresh();};
+  document.getElementById("position").oninput=event=>setPosition(event.target.value);
+  document.getElementById("play").onclick=event=>{paused=!paused;event.target.textContent=paused?"Play motion":"Pause motion";setPosition(video.currentTime);};
+  let previous=performance.now();setInterval(()=>{const now=performance.now(),delta=(now-previous)/1000;previous=now;if(!paused)setPosition((video.currentTime+delta)%Math.max(1,lines.at(-1).end));},50);
+  document.getElementById("capture").onclick=()=>{
+    const shadow=document.getElementById("mac-beats-lyrics-root")?.shadowRoot;if(!shadow)return;
+    if(!shadow.getElementById("static-capture")){const style=document.createElement("style");style.id="static-capture";style.textContent=".scene-word,.edge{transition:none!important}";shadow.append(style);}
+    for(const animation of shadow.getAnimations({subtree:true})){try{animation.finish();}catch{animation.cancel();}}
+  };
+</script>
+<script src="../lyrics-protocol.js"></script>
+<script src="../lyrics-panel.js"></script>
+<script>
+  for(const style of MacBeatsLyricsProtocol.styles){const option=document.createElement("option");option.textContent=style;document.getElementById("style").append(option);}
+  document.getElementById("style").value=visualStyle;document.getElementById("style").onchange=event=>{visualStyle=event.target.value;refresh();};
+  macBeatsLyricsPanel.updatePlayback({connected:true,mediaId:"original-fixture",paused});macBeatsLyricsPanel.updatePublication(publication());
+</script>

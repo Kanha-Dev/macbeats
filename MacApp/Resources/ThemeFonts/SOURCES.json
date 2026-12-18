@@ -1,0 +1,43 @@
+{
+  "retrieved": "2026-11-07",
+  "license": "SIL Open Font License 1.1; see each bundled OFL notice",
+  "officialFranchiseFonts": false,
+  "files": [
+    {
+      "file": "Teko-Variable.ttf",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/teko/Teko%5Bwght%5D.ttf",
+      "sha256": "d1321889f262bbbff632e7976349853399cd097b6f382d4b19790c915c13c1ae",
+      "bytes": 292108
+    },
+    {
+      "file": "Teko-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/teko/OFL.txt",
+      "sha256": "4a193c54e911c1e8194d4db657423f2527f54a1239f24cb67ecb09128dc9f065",
+      "bytes": 4385
+    },
+    {
+      "file": "DelaGothicOne-Regular.ttf",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/delagothicone/DelaGothicOne-Regular.ttf",
+      "sha256": "4ff87a0965f1b0505e5a2c58424bc6ad3cff27e56a82f21c2fc9d6b0e3857ee2",
+      "bytes": 2508848
+    },
+    {
+      "file": "DelaGothicOne-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/delagothicone/OFL.txt",
+      "sha256": "c0014792d4f4abc0508c295b277f2b17ae44465c8dc88d12af9cea48279b5fda",
+      "bytes": 4392
+    },
+    {
+      "file": "ReggaeOne-Regular.ttf",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/reggaeone/ReggaeOne-Regular.ttf",
+      "sha256": "aebe62598732d76036f30ec11bb0ec5f68938e373a06d1b4ceb6b9cf1abf3db2",
+      "bytes": 2153256
+    },
+    {
+      "file": "ReggaeOne-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/reggaeone/OFL.txt",
+      "sha256": "2756c3dcd85ad997b742330f91332fb478afad302708d4149f7bcd4600543ce2",
+      "bytes": 4483
+    }
+  ]
+}

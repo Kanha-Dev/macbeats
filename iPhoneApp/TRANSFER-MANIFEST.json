@@ -1,0 +1,660 @@
+{
+  "schema": "MacBeatsMobileTransfer/v1",
+  "product": "Mac Beats for iPhone and iPad",
+  "delivery": "complete source project and relative local dependencies",
+  "includesPersonalLibraryData": false,
+  "files": [
+    {
+      "path": "App/AppleMusicPlaybackAdapter.swift",
+      "bytes": 18192,
+      "sha256": "1a8f17f0c1851732aff83a44971389961c8fd3cecb0e3356f8c7df8a3e0c2252"
+    },
+    {
+      "path": "App/MacBeatsMobileApp.swift",
+      "bytes": 214,
+      "sha256": "7cc756b90f2729d4b6346661c5e7c8af824c2073eb87e172cf258088e2797293"
+    },
+    {
+      "path": "App/MobileAppModel.swift",
+      "bytes": 25413,
+      "sha256": "21788ef361a83fa85bed94499ba9cbc660bb114c22c4879fc8a250ac5f5cd207"
+    },
+    {
+      "path": "App/MobileAppView.swift",
+      "bytes": 594,
+      "sha256": "e3efbcfa18e13fd2094c36faefa926503b174aaa8408a132820a8bcb702540d5"
+    },
+    {
+      "path": "App/MobileConnectionsView.swift",
+      "bytes": 6587,
+      "sha256": "f04578de55e13b88f8462cf3ccd57fe07cb461e92d6584bf671c86d5ef161743"
+    },
+    {
+      "path": "App/SpotifyPlaybackAdapter.swift",
+      "bytes": 15271,
+      "sha256": "059290d25a809ec9cb5644af93f8330d309fac1897cb4bd9e373dc7796b5b9e1"
+    },
+    {
+      "path": "Configuration/App-Info.plist",
+      "bytes": 2339,
+      "sha256": "71ca17c872037646eed0cce3e4490f2567b051172775827c12995ce0aa9d294a"
+    },
+    {
+      "path": "Configuration/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "bytes": 555992,
+      "sha256": "c533cf0fae8518201d6b2fcf1ecf3b8a161ba8fd7930703d56cfacf69a2c4314"
+    },
+    {
+      "path": "Configuration/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "bytes": 208,
+      "sha256": "3c6addf3f20972a12a0c33e6f6fe9e0857a0bdb512dce5d59f4bd007b236c157"
+    },
+    {
+      "path": "Configuration/Assets.xcassets/Contents.json",
+      "bytes": 60,
+      "sha256": "f5fb0e1f3a8142892ed092efb5955c1c2cc537003a89ad7bbdb9dade7fe8985f"
+    },
+    {
+      "path": "Configuration/PrivacyInfo.xcprivacy",
+      "bytes": 719,
+      "sha256": "6eece0c3d71731285649f2dee83a89d7af99e7b101bdcd8d42b9e7007f641d22"
+    },
+    {
+      "path": "Configuration/README.md",
+      "bytes": 2392,
+      "sha256": "7b262c174632ffa6c1a115a1e13172da0716403221c0ca2b2675c51476840c83"
+    },
+    {
+      "path": "Configuration/Widget-Info.plist",
+      "bytes": 940,
+      "sha256": "46b5376f6693a4b4c0358db631b2720491ae7aea66ea888aedae80ccd70ad615"
+    },
+    {
+      "path": "Configuration/generate-icon.swift",
+      "bytes": 2517,
+      "sha256": "26132dbeb7649cb52a9390e85e2f6be51269a089d6e2e0047d6ec0101f82102f"
+    },
+    {
+      "path": "Configuration/generate-project.py",
+      "bytes": 16304,
+      "sha256": "e125de6579c0ce3acf3f06e38ede3fa8c76d2ac15d3543de00d6f3cee5556a4d"
+    },
+    {
+      "path": "LiveActivity/MacBeatsActivityAttributes.swift",
+      "bytes": 384,
+      "sha256": "94048d78ececea01b7ff634187e5297de3c229e91c9d82503dfc6bcb3f124d86"
+    },
+    {
+      "path": "LiveActivity/MacBeatsLiveActivityWidget.swift",
+      "bytes": 4571,
+      "sha256": "04983632748b62d98786ac8c41cfdc870c1e60c8d494c63fa6efe4bec43a057f"
+    },
+    {
+      "path": "LiveActivity/MobileActivitySnapshot.swift",
+      "bytes": 12933,
+      "sha256": "da410451ac7e9c9bbacb323abbf4014fd5520f9a0a49d5e83d7304df8ab82f4e"
+    },
+    {
+      "path": "LiveActivity/MobileActivityViews.swift",
+      "bytes": 11818,
+      "sha256": "5391013733545d242c8d212270fa66ab2e13a45efc094a227208c3b761c6dd5e"
+    },
+    {
+      "path": "LiveActivity/MobileLiveActivityController.swift",
+      "bytes": 8814,
+      "sha256": "080d64c3d76d49864a082c9c988f11de299682c325043966ad7dcbc70a2c4fc9"
+    },
+    {
+      "path": "LiveActivity/ToggleLyricModeIntent.swift",
+      "bytes": 5069,
+      "sha256": "374d760315021483668bf36cb00a12c3a2de1cae36c670c69c91636551aedf47"
+    },
+    {
+      "path": "MacBeatsMobile.xcodeproj/project.pbxproj",
+      "bytes": 22506,
+      "sha256": "654f084b0729c83d560c407b97f7e24ab414f7666af610c3962d11ab869f0abf"
+    },
+    {
+      "path": "MacBeatsMobile.xcodeproj/xcshareddata/xcschemes/Mac Beats Mobile.xcscheme",
+      "bytes": 2179,
+      "sha256": "dfe76fb0b65150c9bcc2ad72a5e51a02aa1d058cb56c83a4ed008c97ded497b1"
+    },
+    {
+      "path": "Package.swift",
+      "bytes": 1198,
+      "sha256": "27732c7edaa63e2c9e2feca58a1fc82603cdc53d66782ab93d77327c871fe56c"
+    },
+    {
+      "path": "Packages/MacBeatsCore/Package.swift",
+      "bytes": 269,
+      "sha256": "f55a1423fcb367625aac30c6519c3879e9cf2d295edbf88dac62d954f8a4e8d0"
+    },
+    {
+      "path": "Packages/MacBeatsCore/README.md",
+      "bytes": 3028,
+      "sha256": "32f6099f3db56bd094fda80f591675a9dd6fbeb74ac4554640dc9b6e038ed7df"
+    },
+    {
+      "path": "Packages/MacBeatsCore/SourceManifest.json",
+      "bytes": 2112,
+      "sha256": "3299468fdaf200e1edb0aed12c19dc388d953a284861023588274d02410b7641"
+    },
+    {
+      "path": "Packages/MacBeatsCore/Sources/MacBeatsCore/Generated/LyricSourcePolicy.swift",
+      "bytes": 43342,
+      "sha256": "7984347546df6db022b66914d15c0a98b79981daaabfdc06396e30b0c45d0f1f"
+    },
+    {
+      "path": "Packages/MacBeatsCore/Sources/MacBeatsCore/Generated/LyricsModels.swift",
+      "bytes": 62525,
+      "sha256": "2f6e81e9c892c5c8280d60497106ca26c07459ad702a9bde7575a1771054e57b"
+    },
+    {
+      "path": "Packages/MacBeatsCore/Sources/MacBeatsCore/Generated/LyricsProvider.swift",
+      "bytes": 55022,
+      "sha256": "c1026a4886aba23e2811f5e2988492a16c006cb1928edffc77d8605542ce5e22"
+    },
+    {
+      "path": "Packages/MacBeatsCore/Sources/MacBeatsCore/Generated/QRCLyricsParser.swift",
+      "bytes": 9302,
+      "sha256": "c56694897fb05be089acbbd7074c2b07dfb20d170690e71d559186362aeaee54"
+    },
+    {
+      "path": "Packages/MacBeatsCore/Sources/MacBeatsCore/Generated/TTMLLyricsParser.swift",
+      "bytes": 14375,
+      "sha256": "c406500052a167fd627efa4ebe8863f5717c758686017244d832b240b0d4958b"
+    },
+    {
+      "path": "Packages/MacBeatsCore/Sources/MacBeatsCore/MobileLyrics.swift",
+      "bytes": 10737,
+      "sha256": "33c0e54f83fb78db7bcd9363d9b92bb5538764ab383fc8b0a6c9b25e2ee77ebc"
+    },
+    {
+      "path": "Packages/MacBeatsCore/Sources/MacBeatsCore/MobilePlayback.swift",
+      "bytes": 5459,
+      "sha256": "d48a6a25254c07a023ff1f6bc7791f7680163346b805e50b35e1107ffed4f5ee"
+    },
+    {
+      "path": "Packages/MacBeatsCore/Tests/CoreChecks.swift",
+      "bytes": 11779,
+      "sha256": "0500d71624aaf12c7b16234005dedb9bdf3abed2425eeb7273a39a8214a21753"
+    },
+    {
+      "path": "Preview/Generated/ChromePlaybackReader.swift",
+      "bytes": 9173,
+      "sha256": "a273c8b348a4c310c100754a567dd56db7f4404e7dc785aaf4ab29e4b30fbae1"
+    },
+    {
+      "path": "Preview/MacBeatsMobilePreviewApp.swift",
+      "bytes": 417,
+      "sha256": "df2b4c840d70a41bb345189b731b8248f7d6737822a8a9eec30080a0c97326f5"
+    },
+    {
+      "path": "Preview/MacBridgePreviewAdapter.swift",
+      "bytes": 6961,
+      "sha256": "bc1d3120e79e4ff787a66ed0e4fe8720019b80c94c792cc2f97e82ab5f42a817"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10114,
+      "sha256": "a8b3c2262e419bfeb718a4e88b2dd1ebd09e4b4346a53b1cbac2bb0a9e1ae0dd"
+    },
+    {
+      "path": "Shared/MobileConnectionConfiguration.swift",
+      "bytes": 2898,
+      "sha256": "3f0524361126e2005dd844879a74b1ec7075b9e27b6998b337a329e3536a72d6"
+    },
+    {
+      "path": "Shared/MobileDemo.swift",
+      "bytes": 1499,
+      "sha256": "94775f6fb4a88ae4cf23eeae5722d45dd4f4826ae82c6a9f2fd1e3344caa7e48"
+    },
+    {
+      "path": "Shared/MobileLyricRoute.swift",
+      "bytes": 1485,
+      "sha256": "87c625f45114333e4f8ff2c91753175ad97cd95cf151e71ff02de9d16997c1a1"
+    },
+    {
+      "path": "TRANSFER-AND-TEST.md",
+      "bytes": 10114,
+      "sha256": "a8b3c2262e419bfeb718a4e88b2dd1ebd09e4b4346a53b1cbac2bb0a9e1ae0dd"
+    },
+    {
+      "path": "Tests/MobileActivityChecks.swift",
+      "bytes": 23149,
+      "sha256": "543061eddb96b5ac8ef7872665e602b711760589401dc59bd6095e962cad8580"
+    },
+    {
+      "path": "Tests/MobileConnectionChecks.swift",
+      "bytes": 4516,
+      "sha256": "1655144e5bb7b8f9824901fe45cee5557fd5f974f400c0af56d040d36a70c14e"
+    },
+    {
+      "path": "Tests/MobileIntegrationChecks.swift",
+      "bytes": 13278,
+      "sha256": "d000a6828110e6f86d0af6f0563b5977fb7a74dd5c8d84415b25730dd9468a87"
+    },
+    {
+      "path": "Tests/ProductionLyricsChecks.swift",
+      "bytes": 59814,
+      "sha256": "0d9a73926304b64c6dda538ee4d0e4c8d8db205fa7062b9513778c20b1189139"
+    },
+    {
+      "path": "Tests/ProviderCacheChecks.swift",
+      "bytes": 7858,
+      "sha256": "7e3e603390f4668ecdbc99e483ad00059d36afeb863f75b362e70b826014db2a"
+    },
+    {
+      "path": "Tests/RenderMobileViews.swift",
+      "bytes": 10788,
+      "sha256": "66d01dc51af0124d5e35048db9eb0532595c848ae654f3fc25b3d5120c63fcec"
+    },
+    {
+      "path": "Tools/check-core.sh",
+      "bytes": 1562,
+      "sha256": "6e6070ef734ac4e57c39c9a3bb927e540bb61836062ab50cd4ce997f85c0a16f"
+    },
+    {
+      "path": "Tools/check-project.py",
+      "bytes": 17471,
+      "sha256": "03c44fff2dbb45ec85c589d3575316a5e15f284259cf6382257b8ee3da4e6e8e"
+    },
+    {
+      "path": "Tools/validate-xcode.sh",
+      "bytes": 2407,
+      "sha256": "ba44a48b1accd9fb063d45c96754886bd2fcc43252e510204f87d8070c6a7b16"
+    },
+    {
+      "path": "Tools/verify-transfer.py",
+      "bytes": 1158,
+      "sha256": "7b5780820454fa3d3650f0f8be6c54a5e9881fea9ad6fa78dc72a09fa68f08d8"
+    },
+    {
+      "path": "UI/MobileLyricsCanvas.swift",
+      "bytes": 19106,
+      "sha256": "c85ff16ac9da88775029c38c73ca411c6b9e89c02678d5f86974d0c1e2b3b246"
+    },
+    {
+      "path": "UI/MobileStudioState.swift",
+      "bytes": 5362,
+      "sha256": "2f85afa339244e7a5bab7262bd11ecab74b5ceff23b6405878e976f009342b16"
+    },
+    {
+      "path": "UI/MobileStudioView.swift",
+      "bytes": 44232,
+      "sha256": "78b8d2ff009549e29014dfeb3d9621ec15a684961f5fbb1e8762d5a32754e33c"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/Licenses/MPMessagePack-LICENSE.md",
+      "bytes": 1083,
+      "sha256": "4d06648da994e5e56b7377e3704df8835fe6fe6ab190e54b85dd825f32ec6e74"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/NOTICE.md",
+      "bytes": 703,
+      "sha256": "9e9de7510118cb685bc47cf593bcb3702cee7ac69e940098394f8ffeef8a0529"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/Package.swift",
+      "bytes": 537,
+      "sha256": "52717c6eaa910d6aa97a6a9dc140cec3719cd6ab46e6b09d3547c67eba1cdc1d"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/Info.plist",
+      "bytes": 1048,
+      "sha256": "52acf5a59049e771f4ad72739471053a7b93549905d0ec49a3467e9d9d1691bf"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemote.h",
+      "bytes": 11126,
+      "sha256": "c191ca11017d5a9773bc1d24de1a7b1b2eb884231d0a58abf2b2a744d922986e"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteAlbum.h",
+      "bytes": 354,
+      "sha256": "8ee60778b3256aa85199f3908323efdfe9aa7b5f5607d73fc8df5885999892ec"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteArtist.h",
+      "bytes": 352,
+      "sha256": "d7abb2c6215b9b9ed96e6e84bc32cabadef0501418318d20aac728f3e7b51144"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteCommon.h",
+      "bytes": 1248,
+      "sha256": "9ee429d06804b42f726b16510d9cd584931fb891d523120bdf53e86a794c3cda"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteConnectionParams.h",
+      "bytes": 2352,
+      "sha256": "601cbfeacd160047c4cbb0db131f98ec499abe7a7cfbde4cae645f6a2d640972"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteConnectivityAPI.h",
+      "bytes": 1756,
+      "sha256": "d173edcaefa7bbf0638d59ba013182ae5ffbdfef925f0511a6b3b43850256f3a"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteConnectivityState.h",
+      "bytes": 360,
+      "sha256": "3974d800c2e62914fca443c3df1e46f92ae37dcea07a72cdcafefff8b38dc591"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteContentAPI.h",
+      "bytes": 3354,
+      "sha256": "5ecbf10a2987dd3a58fb59ec78f028e89989503711359b9feb24a48d45c5ce4a"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteContentItem.h",
+      "bytes": 1890,
+      "sha256": "013fffe2b7715a81a513c5e983fcd6f27aa9ac0e7d2fd6868ae53fce5d020b4e"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteCrossfadeState.h",
+      "bytes": 471,
+      "sha256": "d3a85b90c763767ebec23aa82185e1dbb9a7bba5b67ca67a4342cf510f08f393"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteImageAPI.h",
+      "bytes": 761,
+      "sha256": "b3676a73a8446180475faddae02a1aecc330dd62117601e4cddd5bc66b4c7081"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteImageRepresentable.h",
+      "bytes": 463,
+      "sha256": "8190529ddb9014a80f032c469613884defedd96e15dd66e7f2ce2bc0b39fcfe1"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteLibraryState.h",
+      "bytes": 598,
+      "sha256": "fde2504f3a5a5442623a8a86dab29b77ed160a2b66e6ffe28b46dc05b17e6cdf"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemotePlaybackOptions.h",
+      "bytes": 875,
+      "sha256": "d46ed760beb3b14cdd0e22c7024f74338c4a440b027271b46a7c7b849b41388c"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemotePlaybackRestrictions.h",
+      "bytes": 1081,
+      "sha256": "f8deb8306694862a07004b9e91c4abbd597515cc739d47a2e58ab5fca90d7a2d"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemotePlayerAPI.h",
+      "bytes": 10256,
+      "sha256": "3c4288345c6a594242b7cfff8585e1652634946aabf9d66ea124d42ddd92871b"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemotePlayerState.h",
+      "bytes": 1332,
+      "sha256": "ecb97ee11eede90e8d98af213e733df9e4eb996475822c1b3b4b65de036f7868"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemotePodcastPlaybackSpeed.h",
+      "bytes": 408,
+      "sha256": "2ba7096b22b546e0a273516cede2d6bb0e87d0c861a1158eed07ef9f834e5b4b"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteTrack.h",
+      "bytes": 1663,
+      "sha256": "cf535c5dc806cca5a120e65ebc0424576c5c8b9cff8faa7c0cecf67dcf1d6804"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteUserAPI.h",
+      "bytes": 4345,
+      "sha256": "53c9335609e6b364334b30677b7184c83827e90b749cfbe6a4f20dd4ba8a2958"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteUserCapabilities.h",
+      "bytes": 438,
+      "sha256": "ae0ce859b8e249050a8531f8873609a35578a0e678c455ae91a103d2144bef2c"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTConfiguration.h",
+      "bytes": 2602,
+      "sha256": "86fa9775d77321c4fcdafbe02fcbc04126bd09c92b1750dce82e8dc0e0636e2c"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTError.h",
+      "bytes": 1129,
+      "sha256": "cd08a556c9ba7a85f3206bbd69d6e805229a38ef152f3add215b25ddfeea2d4c"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTLogin.h",
+      "bytes": 200,
+      "sha256": "df3b716937fb09a90521bdd36b3d37cf483a4888a0e3a4f2a738a3f1214e8e14"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTMacros.h",
+      "bytes": 5024,
+      "sha256": "2f6616eff950f70c2c5d076ae8fa9cb134531d2c6dae9c872ab3236f54fa2238"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTScope.h",
+      "bytes": 7392,
+      "sha256": "c1cd2169186791a76ba0fbc3878c9a4a9db4048a921b8415c21055bb17f52132"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTSession.h",
+      "bytes": 890,
+      "sha256": "f316a752672558ef752a37ef8d50147d6e334d52bb137536f01eb59d166d5581"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTSessionManager.h",
+      "bytes": 7649,
+      "sha256": "18dc35c0f3aa7eddd8113291aa2de72abb9746356f5f25207e545212cb3394b7"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SpotifyAppRemote.h",
+      "bytes": 875,
+      "sha256": "7ff104a83c9c17056f328027ae1f9dfa630530fb244085666d10c406c8699a88"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SpotifyiOS.h",
+      "bytes": 120,
+      "sha256": "15fe68cb9e24accb1ae85214b594fdca73170a08e1ff8d317ee948c08ac8adb9"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Info.plist",
+      "bytes": 766,
+      "sha256": "439ac156ebd97cde7ba29ff63dbc1056cd51920a122eb94625dc7f196f70f38f"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Modules/module.modulemap",
+      "bytes": 100,
+      "sha256": "86ba2e52ccd82f524024bcf2f20202f2fdfeabadea98989f52b3c140d9bdef08"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/PrivacyInfo.xcprivacy",
+      "bytes": 373,
+      "sha256": "5a9b8fc0cddb10201bb47cc2804b3f004c7251476622d25bfc4eb54ed46e1084"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/SpotifyiOS",
+      "bytes": 326160,
+      "sha256": "988704167a3839136c7a4fd83742fca1422dfad48de41354ed07aa8e47611e32"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemote.h",
+      "bytes": 11126,
+      "sha256": "c191ca11017d5a9773bc1d24de1a7b1b2eb884231d0a58abf2b2a744d922986e"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteAlbum.h",
+      "bytes": 354,
+      "sha256": "8ee60778b3256aa85199f3908323efdfe9aa7b5f5607d73fc8df5885999892ec"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteArtist.h",
+      "bytes": 352,
+      "sha256": "d7abb2c6215b9b9ed96e6e84bc32cabadef0501418318d20aac728f3e7b51144"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteCommon.h",
+      "bytes": 1248,
+      "sha256": "9ee429d06804b42f726b16510d9cd584931fb891d523120bdf53e86a794c3cda"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteConnectionParams.h",
+      "bytes": 2352,
+      "sha256": "601cbfeacd160047c4cbb0db131f98ec499abe7a7cfbde4cae645f6a2d640972"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteConnectivityAPI.h",
+      "bytes": 1756,
+      "sha256": "d173edcaefa7bbf0638d59ba013182ae5ffbdfef925f0511a6b3b43850256f3a"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteConnectivityState.h",
+      "bytes": 360,
+      "sha256": "3974d800c2e62914fca443c3df1e46f92ae37dcea07a72cdcafefff8b38dc591"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteContentAPI.h",
+      "bytes": 3354,
+      "sha256": "5ecbf10a2987dd3a58fb59ec78f028e89989503711359b9feb24a48d45c5ce4a"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteContentItem.h",
+      "bytes": 1890,
+      "sha256": "013fffe2b7715a81a513c5e983fcd6f27aa9ac0e7d2fd6868ae53fce5d020b4e"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteCrossfadeState.h",
+      "bytes": 471,
+      "sha256": "d3a85b90c763767ebec23aa82185e1dbb9a7bba5b67ca67a4342cf510f08f393"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteImageAPI.h",
+      "bytes": 761,
+      "sha256": "b3676a73a8446180475faddae02a1aecc330dd62117601e4cddd5bc66b4c7081"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteImageRepresentable.h",
+      "bytes": 463,
+      "sha256": "8190529ddb9014a80f032c469613884defedd96e15dd66e7f2ce2bc0b39fcfe1"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteLibraryState.h",
+      "bytes": 598,
+      "sha256": "fde2504f3a5a5442623a8a86dab29b77ed160a2b66e6ffe28b46dc05b17e6cdf"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemotePlaybackOptions.h",
+      "bytes": 875,
+      "sha256": "d46ed760beb3b14cdd0e22c7024f74338c4a440b027271b46a7c7b849b41388c"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemotePlaybackRestrictions.h",
+      "bytes": 1081,
+      "sha256": "f8deb8306694862a07004b9e91c4abbd597515cc739d47a2e58ab5fca90d7a2d"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemotePlayerAPI.h",
+      "bytes": 10256,
+      "sha256": "3c4288345c6a594242b7cfff8585e1652634946aabf9d66ea124d42ddd92871b"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemotePlayerState.h",
+      "bytes": 1332,
+      "sha256": "ecb97ee11eede90e8d98af213e733df9e4eb996475822c1b3b4b65de036f7868"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemotePodcastPlaybackSpeed.h",
+      "bytes": 408,
+      "sha256": "2ba7096b22b546e0a273516cede2d6bb0e87d0c861a1158eed07ef9f834e5b4b"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteTrack.h",
+      "bytes": 1663,
+      "sha256": "cf535c5dc806cca5a120e65ebc0424576c5c8b9cff8faa7c0cecf67dcf1d6804"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteUserAPI.h",
+      "bytes": 4345,
+      "sha256": "53c9335609e6b364334b30677b7184c83827e90b749cfbe6a4f20dd4ba8a2958"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteUserCapabilities.h",
+      "bytes": 438,
+      "sha256": "ae0ce859b8e249050a8531f8873609a35578a0e678c455ae91a103d2144bef2c"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTConfiguration.h",
+      "bytes": 2602,
+      "sha256": "86fa9775d77321c4fcdafbe02fcbc04126bd09c92b1750dce82e8dc0e0636e2c"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTError.h",
+      "bytes": 1129,
+      "sha256": "cd08a556c9ba7a85f3206bbd69d6e805229a38ef152f3add215b25ddfeea2d4c"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTLogin.h",
+      "bytes": 200,
+      "sha256": "df3b716937fb09a90521bdd36b3d37cf483a4888a0e3a4f2a738a3f1214e8e14"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTMacros.h",
+      "bytes": 5024,
+      "sha256": "2f6616eff950f70c2c5d076ae8fa9cb134531d2c6dae9c872ab3236f54fa2238"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTScope.h",
+      "bytes": 7392,
+      "sha256": "c1cd2169186791a76ba0fbc3878c9a4a9db4048a921b8415c21055bb17f52132"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTSession.h",
+      "bytes": 890,
+      "sha256": "f316a752672558ef752a37ef8d50147d6e334d52bb137536f01eb59d166d5581"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTSessionManager.h",
+      "bytes": 7649,
+      "sha256": "18dc35c0f3aa7eddd8113291aa2de72abb9746356f5f25207e545212cb3394b7"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SpotifyAppRemote.h",
+      "bytes": 875,
+      "sha256": "7ff104a83c9c17056f328027ae1f9dfa630530fb244085666d10c406c8699a88"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SpotifyiOS.h",
+      "bytes": 120,
+      "sha256": "15fe68cb9e24accb1ae85214b594fdca73170a08e1ff8d317ee948c08ac8adb9"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Info.plist",
+      "bytes": 766,
+      "sha256": "439ac156ebd97cde7ba29ff63dbc1056cd51920a122eb94625dc7f196f70f38f"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Modules/module.modulemap",
+      "bytes": 100,
+      "sha256": "86ba2e52ccd82f524024bcf2f20202f2fdfeabadea98989f52b3c140d9bdef08"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/PrivacyInfo.xcprivacy",
+      "bytes": 373,
+      "sha256": "5a9b8fc0cddb10201bb47cc2804b3f004c7251476622d25bfc4eb54ed46e1084"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/SpotifyiOS",
+      "bytes": 590536,
+      "sha256": "456f5066a3b7d93854b5a02358ab58baa1d952dfcc21eb77ff4de5cf21935bd3"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/UPSTREAM-README.md",
+      "bytes": 13682,
+      "sha256": "60133cae181ebe9c88f72da487f2d6e46988fb5162b031870c91fdff13d62654"
+    },
+    {
+      "path": "Vendor/SpotifyiOS/UPSTREAM.json",
+      "bytes": 10107,
+      "sha256": "f53b1fac3f03733ff707a7bbf6afeebf7ad58d5bdd89b25fad6fe645f0cb0b76"
+    }
+  ],
+  "iosCompiledOnSourceMac": false,
+  "physicalDeviceTestedOnSourceMac": false
+}

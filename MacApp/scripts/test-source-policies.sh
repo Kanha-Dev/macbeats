@@ -1,0 +1,6 @@
+#!/bin/zsh
+set -euo pipefail
+cd "${0:A:h:h}"
+mkdir -p build
+swiftc -O -swift-version 6 Sources/VerciClone/LyricsModels.swift Sources/VerciClone/LyricSourcePolicy.swift Sources/VerciClone/TTMLLyricsParser.swift Sources/VerciClone/QRCLyricsParser.swift Sources/VerciClone/SuppliedLyricReadings.swift Sources/VerciClone/LyricsProvider.swift scripts/test-source-policies.swift -o build/SourcePolicyTests
+build/SourcePolicyTests

@@ -1,0 +1,71 @@
+{
+  "manifest_version": 3,
+  "name": "Mac Beats \u00b7 Music bridge",
+  "description": "Spotify, Apple Music and YouTube Music playback, connected locally to Mac Beats on your Mac.",
+  "version": "0.4.8",
+  "minimum_chrome_version": "111",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAytHrNTcnArMwyPL4hJePgd7OtdQ1PPgIjQcyGUbKNQT0E5oeRRQUrviGf+y1Ax+4ZOjJQgg4B53nJVB6KIIaPZ0U/I5u+ZVbkU31c5Y+jbJDdq38nv+uAy48YdPf6kv2tdVfEf/AJW3+t0kBRuf0zfSLDK6RO8QZpBM2bCm5s0ElF8OM3gygn1TBIuOpHm1s78r+eRjQU5TH1bD5dfXQj0PdLeoGYjWTYZD0q/H71nk7U+phkTdcreqpC7appyWaAli3izqQpwoTQwVrX9KEtwP+73IdUaqWh4mDc41+yaClybUUhYMDrpOYbpsCDWhVyNvZcZTzPR6h+VjueLeSkQIDAQAB",
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "https://music.youtube.com/*",
+    "https://open.spotify.com/*",
+    "https://music.apple.com/*"
+  ],
+  "background": {
+    "service_worker": "worker.mjs",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://music.youtube.com/*"
+      ],
+      "js": [
+        "page-controls.js",
+        "native-lyrics.js",
+        "probe.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://music.youtube.com/*"
+      ],
+      "js": [
+        "lyrics-protocol.js",
+        "content.js",
+        "lyrics-panel.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://open.spotify.com/*",
+        "https://music.apple.com/*"
+      ],
+      "js": [
+        "page-controls.js",
+        "web-probe.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://open.spotify.com/*",
+        "https://music.apple.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_title": "Mac Beats",
+    "default_popup": "popup.html"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "tool": "built-in image_gen",
+  "purpose": "Original app-bundled painted Lyric Mode wallpapers",
+  "generated": "2026-11-04",
+  "assets": [
+    {
+      "name": "BlackPaint",
+      "file": "BlackPaint.png",
+      "sha256": "ddce26bbca42c904b1080c7d88ff32d74b9e03a7e8cca0fcfb437fba3f560bd8"
+    },
+    {
+      "name": "CharcoalPaint",
+      "file": "CharcoalPaint.png",
+      "sha256": "0bdba9ff6f5f9b474bf09287dcfee1a27dfaae772a77bfc43dfab71902799c6a"
+    },
+    {
+      "name": "WhitePaint",
+      "file": "WhitePaint.png",
+      "sha256": "41b150908340c51bbad31a353c12c4b48abe532ed3c8fa586efdf1a8f0604f35"
+    },
+    {
+      "name": "BluePaint",
+      "file": "BluePaint.png",
+      "sha256": "673508cff6f5d6841840b8bd332a58a30ac4b703c48a65d394bcfd60b4b2f8b3"
+    },
+    {
+      "name": "RedPaint",
+      "file": "RedPaint.png",
+      "sha256": "aa72a89437013107897995894c55346dd75bc453ac3062f1142d23eda79fa7c0"
+    },
+    {
+      "name": "SupermanPaint",
+      "file": "SupermanPaint.png",
+      "sha256": "773b81f1bc87eb68f1035a035f383c63da96a3562ce45ccec16d5550c6553fd7"
+    },
+    {
+      "name": "SpidermanPaint",
+      "file": "SpidermanPaint.png",
+      "sha256": "72acc26226cf3cfac2d7ca061d67d317f416f989a96d0a1bb9fc038e70eec2ba"
+    }
+  ]
+}

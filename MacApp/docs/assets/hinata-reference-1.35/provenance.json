@@ -1,0 +1,17 @@
+{
+  "mode": "built-in image_gen",
+  "selectedAsset": "/Users/kanhgupt/Documents/Personal/macbeats/MacApp/Resources/ThemeMotion/HinataSpikeAtlas-v2.png",
+  "generatedSource": "/Users/kanhgupt/.codex/generated_images/01a1b477-93e4-7950-bd00-2b2c114a69a9/exec-1e602a8f-334e-45a0-b9f7-90bcb80761db.png",
+  "sha256": "c4fd568171a3e18cf9ca5b4621414be5c61a1cc3ecee4c0b5180267aa0fb53b5",
+  "compressedBytes": 869536,
+  "width": 1774,
+  "height": 887,
+  "decodedRGBABytes": 6294152,
+  "atlasGrid": [
+    4,
+    2
+  ],
+  "variants": "Native animation profiles share the same8rear-facing sourceposes; not5unrelated generatedidentities.",
+  "fidelity": "Reference-led generatedcutoutart, not a literalpixelcopy.",
+  "alphaQA": "NativeCGImage compositing inspectedoncharcoaldark; characteropaqueandtransparentexteriorcorrect. Toolstraight-alpha previewshowscoloredzero/lowalphaedgeRGB; nativecompositeisclean."
+}

@@ -1,0 +1,42 @@
+{
+  "tool": "built-in image_gen",
+  "generated": "2026-11-05",
+  "assets": [
+    {
+      "name": "ObsidianPaint",
+      "file": "ObsidianPaint.png",
+      "generatedSource": "/Users/kanhgupt/.codex/generated_images/01a1a61c-8499-7fe3-ab51-ba46feb3ce3d/exec-a10ae824-07a5-4da2-8be6-645b58e1d338.png",
+      "sha256": "893c9591d66c3d324fb655be3341afe914e8c7008cb0a77b31647ace446c931a"
+    },
+    {
+      "name": "GraphitePaint",
+      "file": "GraphitePaint.png",
+      "generatedSource": "/Users/kanhgupt/.codex/generated_images/01a1a61c-8499-7fe3-ab51-ba46feb3ce3d/exec-a3075696-c415-4b39-81fd-cacbab68a12f.png",
+      "sha256": "c4b82f512bb341118756612edd8085d13f6b39783e5c8eb72ef04b82ff3e337e"
+    },
+    {
+      "name": "AshPaint",
+      "file": "AshPaint.png",
+      "generatedSource": "/Users/kanhgupt/.codex/generated_images/01a1a61c-8499-7fe3-ab51-ba46feb3ce3d/exec-6e20c7b5-532a-4c63-8319-db9cfa7d35fd.png",
+      "sha256": "34548242d4ba143641e08c0109090cc7afb6d28f8e312107be4ea3292a899980"
+    },
+    {
+      "name": "SpiderNoirPaint",
+      "file": "SpiderNoirPaint.png",
+      "generatedSource": "/Users/kanhgupt/.codex/generated_images/01a1a61c-8499-7fe3-ab51-ba46feb3ce3d/exec-fd4f6f55-ff04-4e26-a114-7e7405510e11.png",
+      "sha256": "28748d1a1144a4072adc97e6f827d20b321712f18dd1b3c9ffe7382d68aa5ac1"
+    },
+    {
+      "name": "BlueLockNoirPaint",
+      "file": "BlueLockNoirPaint.png",
+      "generatedSource": "/Users/kanhgupt/.codex/generated_images/01a1a61c-8499-7fe3-ab51-ba46feb3ce3d/exec-a95c3bd3-83e8-4434-861b-9f178037c09e.png",
+      "sha256": "331453fbf18cb30d2ef95796b3bb233b0157ad0d39956ccff547120432ef6230"
+    },
+    {
+      "name": "HaikyuuNoirPaint",
+      "file": "HaikyuuNoirPaint.png",
+      "generatedSource": "/Users/kanhgupt/.codex/generated_images/01a1a61c-8499-7fe3-ab51-ba46feb3ce3d/exec-58524cdd-204b-4275-b697-034c9e0e534c.png",
+      "sha256": "b503dec7fc7bd172d9833639363ff47cef6e4a013f02989af64a2f0279d99455"
+    }
+  ]
+}

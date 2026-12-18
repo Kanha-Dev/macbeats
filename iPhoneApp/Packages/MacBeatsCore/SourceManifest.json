@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "generator": "scripts/sync-mobile-core.py",
+  "sources": [
+    {
+      "source": "Sources/VerciClone/LyricsModels.swift",
+      "generated": "Mobile/Packages/MacBeatsCore/Sources/MacBeatsCore/Generated/LyricsModels.swift",
+      "sha256": "2f6e81e9c892c5c8280d60497106ca26c07459ad702a9bde7575a1771054e57b"
+    },
+    {
+      "source": "Sources/VerciClone/LyricSourcePolicy.swift",
+      "generated": "Mobile/Packages/MacBeatsCore/Sources/MacBeatsCore/Generated/LyricSourcePolicy.swift",
+      "sha256": "7984347546df6db022b66914d15c0a98b79981daaabfdc06396e30b0c45d0f1f"
+    },
+    {
+      "source": "Sources/VerciClone/TTMLLyricsParser.swift",
+      "generated": "Mobile/Packages/MacBeatsCore/Sources/MacBeatsCore/Generated/TTMLLyricsParser.swift",
+      "sha256": "c406500052a167fd627efa4ebe8863f5717c758686017244d832b240b0d4958b"
+    },
+    {
+      "source": "Sources/VerciClone/QRCLyricsParser.swift",
+      "generated": "Mobile/Packages/MacBeatsCore/Sources/MacBeatsCore/Generated/QRCLyricsParser.swift",
+      "sha256": "c56694897fb05be089acbbd7074c2b07dfb20d170690e71d559186362aeaee54"
+    },
+    {
+      "source": "Sources/VerciClone/LyricsProvider.swift",
+      "generated": "Mobile/Packages/MacBeatsCore/Sources/MacBeatsCore/Generated/LyricsProvider.swift",
+      "sha256": "c1026a4886aba23e2811f5e2988492a16c006cb1928edffc77d8605542ce5e22",
+      "snapshotBaseSHA256": "3fe943561cfbbcf695e480e269d8708ea02ac165996b5ee3fac355df5eafd635",
+      "intentionalPorts": [
+        {
+          "date": "2026-11-06",
+          "change": "Bound retained lyric timelines to 16 and negative results to 128; preserve existing 120-second Automatic-estimate, 300-second miss and 14-day authored-cue TTLs; bound both save and cold disk-adoption paths.",
+          "reference": "MacApp/Sources/VerciClone/LyricsProvider.swift",
+          "referenceSHA256": "9f4356a42fab78c32397a51356cb1a52e66a7f8ba2a6734d0770da2458263d28",
+          "scope": "Cache retention only. Does not port Mac Romanized-reading/provider features or establish current desktop byte parity."
+        }
+      ]
+    }
+  ]
+}

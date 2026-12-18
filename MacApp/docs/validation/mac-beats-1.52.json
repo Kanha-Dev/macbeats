@@ -1,0 +1,46 @@
+{
+  "appSettingsPreserved": true,
+  "build": 69,
+  "builds": {
+    "arm64": "passed",
+    "x86_64": "passed"
+  },
+  "changedSwiftSources": [
+    "VerciClone/LyricRenderer.swift"
+  ],
+  "coverage": [
+    "exact cutoff",
+    "short/long gaps",
+    "intro/no lyrics",
+    "seek and paused song time",
+    "playback rate",
+    "display-linked native cutoff and cue return without a source packet",
+    "real coordinator lock/Lyric Mode",
+    "Retina raster rest composition",
+    "pause/ad/stale retirement"
+  ],
+  "focusedRestChecks": 60,
+  "installedBuildMatches": true,
+  "installer": {
+    "bytes": 50776252,
+    "filename": "Mac-Beats-1.52.0-universal2.dmg",
+    "notarized": false,
+    "sha256": "3bd1eccb8125423b2d5f0b1e202d126523fbbb202d8024951c30b60c573eb464",
+    "strictSignatureAndMountedCopyVerified": true
+  },
+  "limits": [
+    "Browser overlay unchanged",
+    "Untimed lyric text bypasses timeout",
+    "No new authenticated Lock Screen or physical multi-monitor check",
+    "iPhone/iPad unchanged; native build/device validation still required"
+  ],
+  "lyricHoldSongSeconds": 6,
+  "lyricRendererSHA256": "2dc72f4728060e3d96a88bb720e23e62c3f5fbe7406bf24311c258f7f545db0c",
+  "macProjectGraphChecks": 424,
+  "onlyPreferenceDifference": "window autosave geometry",
+  "passed": true,
+  "payloadRejectionCases": 7,
+  "playbackCommandsSent": 0,
+  "threshold": "At cue end +6 seconds, inactive sentence becomes music symbols; next real cue is immediate",
+  "version": "1.52.0"
+}

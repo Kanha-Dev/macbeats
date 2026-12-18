@@ -1,0 +1,30 @@
+{
+  "tool": "built-in image_gen",
+  "generated": "2026-11-05",
+  "prompts": [
+    {
+      "name": "ObsidianPaint",
+      "prompt": "Use case: stylized-concept. Asset type: premium macOS full-screen lyric wallpaper, landscape 16:9. Original painterly artwork, rich physical impasto and dry-brush fibers, tactile matte canvas, subtle natural pigment variation; no text, lettering, watermarks, UI, logos or people. Keep the broad middle 70% calm and very dark to support bright readable lyrics, with character concentrated at the edges, no bright central hotspot. High-detail wallpaper, no border or mockup. Obsidian black paint: near-black warm graphite, sweeping broad palette-knife ridges and thick black oil paint along lower/left edges, small polished obsidian highlights on raised pigment. Luxurious minimal dark composition, distinct layered black values; gentle brush arcs, restrained sepia undertone."
+    },
+    {
+      "name": "GraphitePaint",
+      "prompt": "Use case: stylized-concept. Asset type: premium macOS full-screen lyric wallpaper, landscape 16:9. Original painterly artwork, rich physical impasto and dry-brush fibers, tactile matte canvas, subtle natural pigment variation; no text, lettering, watermarks, UI, logos or people. Keep the broad middle 70% calm and very dark to support bright readable lyrics, with character concentrated at the edges, no bright central hotspot. High-detail wallpaper, no border or mockup. Graphite charcoal paint: cool graphite black with smoky ash-gray charcoal rubbings and horizontal dry brush swaths, worn paper grain, fine crosshatched graphite and broad rubbed-out marks around top/right edges, low contrast quiet central dark slate. Avoid brown. Artful atmospheric museum-quality material study."
+    },
+    {
+      "name": "AshPaint",
+      "prompt": "Use case: stylized-concept. Asset type: premium macOS full-screen lyric wallpaper, landscape 16:9. Original painterly artwork, rich physical impasto and dry-brush fibers, tactile matte canvas, subtle natural pigment variation; no text, lettering, watermarks, UI, logos or people. Keep the broad middle 70% calm and very dark to support bright readable lyrics, with character concentrated at the edges, no bright central hotspot. High-detail wallpaper, no border or mockup. Ash ink wash: deep neutral coal black canvas, vapor-like soft charcoal ink clouds and layered muted silver-gray wet-on-dry edges, delicate ash dust, broad sweeping pale graphite brush curvature only at corners. Restrained monochrome expressive hand-painted mural, central area nearly black."
+    },
+    {
+      "name": "SpiderNoirPaint",
+      "prompt": "Use case: stylized-concept. Asset type: premium macOS full-screen lyric wallpaper, landscape 16:9. Original painterly artwork, rich physical impasto and dry-brush fibers, tactile matte canvas, subtle natural pigment variation; no text, lettering, watermarks, UI, logos or people. Keep the broad middle 70% calm and very dark to support bright readable lyrics, with character concentrated at the edges, no bright central hotspot. High-detail wallpaper, no border or mockup. Spider-Man-inspired noir paint wallpaper: black and charcoal layered acrylic, subtle deep oxblood red pigment traces and cold gray-blue highlights, fine hand-drawn spiderweb strands woven into upper corners, angular city rooftop silhouettes emerging faintly at lower perimeter, tiny abstract eight-legged spider at one edge. No character portrait, no emblem, no readable text. Elegant kinetic comic ink crosshatching, 90 percent black/charcoal; lyrics center unobstructed."
+    },
+    {
+      "name": "BlueLockNoirPaint",
+      "prompt": "Use case: stylized-concept. Asset type: premium macOS full-screen lyric wallpaper, landscape 16:9. Original painterly artwork, rich physical impasto and dry-brush fibers, tactile matte canvas, subtle natural pigment variation; no text, lettering, watermarks, UI, logos or people. Keep the broad middle 70% calm and very dark to support bright readable lyrics, with character concentrated at the edges, no bright central hotspot. High-detail wallpaper, no border or mockup. Blue Lock-inspired noir paint wallpaper: black charcoal impasto with dark cobalt-electric blue pigment dry-brushed along lower corners, angular puzzle fragments etched faintly in graphite, subtle soccer pitch geometry and a fragmented football pattern at distant lower right, swift jagged blue brush energy at upper edges. No characters, insignia, numbers or text. 90 percent black/charcoal, striking but very dark calm central area."
+    },
+    {
+      "name": "HaikyuuNoirPaint",
+      "prompt": "Use case: stylized-concept. Asset type: premium macOS full-screen lyric wallpaper, landscape 16:9. Original painterly artwork, rich physical impasto and dry-brush fibers, tactile matte canvas, subtle natural pigment variation; no text, lettering, watermarks, UI, logos or people. Keep the broad middle 70% calm and very dark to support bright readable lyrics, with character concentrated at the edges, no bright central hotspot. High-detail wallpaper, no border or mockup. Haikyuu-inspired noir paint wallpaper: warm coal-black and charcoal painterly canvas, muted burnt-orange pigment on raised brushstrokes around perimeter, delicate volleyball net lines dissolving into charcoal at far left, a hand-painted abstract volleyball arc and small feather-like brush gestures at lower right, bold athletic ink sweep without text. No characters or logos. 90 percent black/charcoal and softly textured nearly black central area."
+    }
+  ]
+}

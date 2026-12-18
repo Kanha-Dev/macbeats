@@ -1,0 +1,68 @@
+{
+  "sourceSHA256": "c4fd568171a3e18cf9ca5b4621414be5c61a1cc3ecee4c0b5180267aa0fb53b5",
+  "outputSHA256": "fcef5cc90ff3f0903211adba962b7deac6cae3c7fc56b817ee5708ef19de5c3d",
+  "outputBytes": 758191,
+  "quality": 5,
+  "settings": {
+    "filter_speckle": 2,
+    "color_precision": 7,
+    "layer_difference": 8,
+    "length_threshold": 3.5
+  },
+  "frames": [
+    {
+      "pose": 0,
+      "paths": 886,
+      "segments": 9877,
+      "svgBytes": 279782
+    },
+    {
+      "pose": 1,
+      "paths": 909,
+      "segments": 10306,
+      "svgBytes": 295235
+    },
+    {
+      "pose": 2,
+      "paths": 973,
+      "segments": 10907,
+      "svgBytes": 310077
+    },
+    {
+      "pose": 3,
+      "paths": 997,
+      "segments": 10744,
+      "svgBytes": 304400
+    },
+    {
+      "pose": 4,
+      "paths": 1074,
+      "segments": 11670,
+      "svgBytes": 336371
+    },
+    {
+      "pose": 5,
+      "paths": 1109,
+      "segments": 12519,
+      "svgBytes": 360891
+    },
+    {
+      "pose": 6,
+      "paths": 1115,
+      "segments": 11551,
+      "svgBytes": 329227
+    },
+    {
+      "pose": 7,
+      "paths": 1030,
+      "segments": 11561,
+      "svgBytes": 331576
+    }
+  ],
+  "runtime": "Eight native PDF vector pages; no embedded images, font or runtime tracing dependency.",
+  "tools": {
+    "vtracer": "0.6.12",
+    "pillow": "12.0.0"
+  },
+  "source": "Reference-led generated eight-pose atlas; tracing preserves composition, does not add missing original detail."
+}

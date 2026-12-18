@@ -1,0 +1,54 @@
+{
+  "accessedDate": "2026-11-08",
+  "scope": "References inform original native vector composition/material; no remote image or text asset is embedded.",
+  "references": [
+    {
+      "reference": "Stadium skin, tiered spectators and approach",
+      "url": "https://www.herzogdemeuron.com/projects/205-allianz-arena/",
+      "styles": "Blue Lock",
+      "interpretation": "Luminous faceted perimeter cells, recessed stadium architecture and lamp/cable detailing; no additional pitch, football or puzzle motif."
+    },
+    {
+      "reference": "Gym roof, material detailing and ventilation",
+      "url": "https://www.herzogdemeuron.com/projects/354-1-arena-do-morro/",
+      "styles": "Haikyuu",
+      "interpretation": "Lapped roof/timber supports, vented construction and bleacher material; no additional net, ball or court marking."
+    },
+    {
+      "reference": "Cropped woodblock framing and rain depth",
+      "url": "https://www.metmuseum.org/art/collection/search/36977",
+      "styles": "Naruto / Divide Ink / Ship",
+      "interpretation": "Peripheral architectural framing, engraved weather marks and layered near/far relief."
+    },
+    {
+      "reference": "Art Deco pilasters, stepped parapets and recessed panels",
+      "url": "https://smconservancy.org/property/wilshire-theatre/",
+      "styles": "Superman/Punk, Michael, Spotlight",
+      "interpretation": "Stepped city and theatre cornices, recessed windows, balcony/coffer details; no superhero emblem, performer or spotlight duplication."
+    },
+    {
+      "reference": "Nebula structure and dark lanes",
+      "url": "https://science.nasa.gov/gallery/hubbles-nebulae/",
+      "styles": "Constellation",
+      "interpretation": "Disconnected atmospheric strata and a distant observatory, with no second lyric constellation graph."
+    },
+    {
+      "reference": "Graphic print workshop / material interplay",
+      "url": "https://www.moma.org/calendar/exhibitions/2735",
+      "styles": "Visual / Fisheye",
+      "interpretation": "Ink registration, material facets and calibrated optical construction around the quiet center."
+    },
+    {
+      "reference": "Woven textile craftsmanship",
+      "url": "https://www.vam.ac.uk/collections/textiles/",
+      "styles": "Ribbon / Simple",
+      "interpretation": "Peripheral warp/weft, slat relief and fabric material accents; no repeated foreground ribbon."
+    },
+    {
+      "reference": "Coral habitats / reef structures",
+      "url": "https://www.fisheries.noaa.gov/national/habitat-conservation/deep-sea-coral-habitat",
+      "styles": "Sharks",
+      "interpretation": "Seabed fan/coral and seagrass branch textures, not another animal silhouette."
+    }
+  ]
+}

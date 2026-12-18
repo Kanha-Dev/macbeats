@@ -1,0 +1,13 @@
+# Current artwork provenance
+
+Runtime artwork is native Swift/Core Graphics/Core Animation, except the bundled painted PNG canvases, Karasuno flag, theme fonts and vector pose PDF. Offline tools and photo references are not runtime dependencies.
+
+- **Hinata:** `Resources/ThemeMotion/HinataSpikeVector-v1.pdf` is an eight-page vector-only pose asset. `docs/assets/hinata-reference-1.35/` retains the accepted atlas, original user references, court plate, prompts and provenance. `docs/assets/hinata-reference-1.36/` records exact offline regeneration; `scripts/vectorize-hinata.py` is the developer converter. Whip spike is the sole active timeline. The generated atlas is reference-led artwork, not literal source-pixel identity.
+- **Blue Lock portrait:** `docs/assets/blue-lock-reference-1.32/` retains the supplied photo, traced SVG, expected encoded vectors and portable extraction recipe. Runtime uses compiled cached paths in `MacBeatsThemeArtworkBlueLockSketch.swift`, with no photo/Vision processing. `blue-lock-puzzles-1.35/references.json` records the Ego drift reference direction.
+- **Karasuno flag:** the exact retained `Resources/KarasunoFlag.png` SHA-256 is `fd9916960af223d11b009bc43e3c7e8456800e329712ec137c684f8e1a0a4929`.
+- **Paints:** `docs/assets/paint-prompts*.json` and `paint-assets*.json` retain prompts/manifests for the bundled PNGs. The newer style-scene canvases are native paint geometry, with no extra image resource.
+- **Fonts:** `Resources/ThemeFonts` contains three licensed alternative display faces and their OFL notices. `scripts/verify-theme-fonts.py` checks all six font/license hashes. They are not official franchise fonts. System fallback fonts remain available.
+- **Final lyric artwork:** Blue Lock retains Fracture only. Punk Rocker retains Original Hope only, with a matte scarlet left cape and warm red folds matching the app theme. Alternative banks and selector metadata are retired. Typography, geometry and other accepted artwork remain unchanged.
+- **Wallpaper Studio:** All 17 styles include three authored native environment designs, refined with detailed peripheral architecture, material relief, joinery and fittings. See `../assets/refresh-art-1.40/wallpaper-reference-study.json` for the primary visual references. They extend foreground motifs through peripheral architecture, materials and light; thumbnail protection scales with its logical canvas. There are no new photo/image generation dependencies.
+
+Historical design notes, trial movies, retired choices and previous release notes are preserved outside the transferable project in the Mac Beats Archives folder. Current implementation and validation live in the main architecture/shipping documents.

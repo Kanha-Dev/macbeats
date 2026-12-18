@@ -1,0 +1,68 @@
+{
+  "build": 68,
+  "builds": {
+    "arm64": "passed",
+    "x86_64": "passed"
+  },
+  "checks": {
+    "displayClock": 1201,
+    "gpu": 261,
+    "macProjectGraph": 424,
+    "nativeIntegration": 224,
+    "payloadRejectionCases": 7,
+    "preview": 272,
+    "previewCases": 15,
+    "settings": 142,
+    "styleEntry": 158,
+    "styles": 17,
+    "surfaces": 2,
+    "wave": 46
+  },
+  "chromeBridgeVersion": "0.4.4",
+  "installed": {
+    "alternativeControlsAbsent": true,
+    "chromeHostUsesInstalledApp": true,
+    "fourPatternsVerified": true,
+    "playbackCommandsSent": 0,
+    "playbackStatePreserved": true,
+    "settingsPreservedExceptRetiredPatternKeys": true
+  },
+  "installer": {
+    "bytes": 50758575,
+    "filename": "Mac-Beats-1.51.0-universal2.dmg",
+    "notarized": false,
+    "sha256": "0ca0e5c74fca3217fd286a695a321a63e64448c479e135e39eb4f25a3fc8ef63",
+    "signature": "ad hoc",
+    "strictSignatureAndMountedCopyVerified": true
+  },
+  "limits": [
+    "No fresh authenticated Lock Screen test",
+    "No physical second-display test",
+    "No Intel hardware runtime test",
+    "GPU snapshots are not physical compositor FPS",
+    "iPhone/iPad payload unchanged; first native Xcode/device test remains"
+  ],
+  "passed": true,
+  "patterns": {
+    "Comet Trail": "Meteor Rush",
+    "Ember Wake": "Flare",
+    "Plasma Storm": "Arc",
+    "Wave Perimeter": "Surge"
+  },
+  "selectedAppearance": {
+    "allAliasesIdentical": true,
+    "baselineFrames": 240,
+    "currentAliasFrames": 960,
+    "flareByteIdentical": true,
+    "maximumChangedPixelsPerFrame": 10,
+    "maximumChannelDifference255": 1
+  },
+  "sourceSHA256": {
+    "AmbientLightView.swift": "dc3c2dbb602184d9beb76eda6460f19a18969a60f0a3a00872a66e0b07f8675b",
+    "AppSettings.swift": "2bedb5888005eefea53c57b3140d7133759a19451a1b56d6c131eccaca22cd2e",
+    "MacBeatsAppTheme.swift": "52a143ed59a84f6a264b9f5fb52efbe60f5f8ca015f95750a811bbdb4ff69b9a",
+    "MacBeatsWindow.swift": "8f6fcdbbe69685501c04c28d3a393c516a5a8b7d8ea89c35a23d6ea394d83363"
+  },
+  "unchangedSwiftSourceFilesComparedWith150": 71,
+  "version": "1.51.0"
+}

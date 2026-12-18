@@ -1,0 +1,21 @@
+{
+  "purpose": "User-supplied pose references. First image anchors rear-facing silhouette; remaining images guide the arm swing, bow and folded soles. These court images are not runtime resources.",
+  "files": [
+    {
+      "file": "hinata-reference-1.png",
+      "sha256": "f179fe946c3601465b2677c25f5c96fc99e99137d2f0f983104072f13fcde258"
+    },
+    {
+      "file": "hinata-reference-2.png",
+      "sha256": "aeb56c483d05eda3f55e140823eb94d460dcd0219fa768ea26339881fa97debf"
+    },
+    {
+      "file": "hinata-reference-3.png",
+      "sha256": "40875b3cc14f8a989527d73b7338a915247809b3343ff599d6531a8a609a13e0"
+    },
+    {
+      "file": "hinata-reference-4.png",
+      "sha256": "b017103ddc6ba35a671706d29af15a7f47c2f2042a3141b0cdf150b69bfe7053"
+    }
+  ]
+}

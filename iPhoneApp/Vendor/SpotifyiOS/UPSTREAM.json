@@ -1,0 +1,292 @@
+{
+  "repository": "https://github.com/spotify/ios-sdk",
+  "tag": "v5.0.1",
+  "archiveURL": "https://codeload.github.com/spotify/ios-sdk/zip/refs/tags/v5.0.1",
+  "archiveSHA256": "0a33b716c124de3b5c195fd35c3d34940a6ef9d57918fd68e8f3c567a88c0063",
+  "files": [
+    {
+      "path": "Licenses/MPMessagePack-LICENSE.md",
+      "bytes": 1083
+    },
+    {
+      "path": "Package.swift",
+      "bytes": 537
+    },
+    {
+      "path": "SpotifyiOS.xcframework/Info.plist",
+      "bytes": 1048
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemote.h",
+      "bytes": 11126
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteAlbum.h",
+      "bytes": 354
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteArtist.h",
+      "bytes": 352
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteCommon.h",
+      "bytes": 1248
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteConnectionParams.h",
+      "bytes": 2352
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteConnectivityAPI.h",
+      "bytes": 1756
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteConnectivityState.h",
+      "bytes": 360
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteContentAPI.h",
+      "bytes": 3354
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteContentItem.h",
+      "bytes": 1890
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteCrossfadeState.h",
+      "bytes": 471
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteImageAPI.h",
+      "bytes": 761
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteImageRepresentable.h",
+      "bytes": 463
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteLibraryState.h",
+      "bytes": 598
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemotePlaybackOptions.h",
+      "bytes": 875
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemotePlaybackRestrictions.h",
+      "bytes": 1081
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemotePlayerAPI.h",
+      "bytes": 10256
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemotePlayerState.h",
+      "bytes": 1332
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemotePodcastPlaybackSpeed.h",
+      "bytes": 408
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteTrack.h",
+      "bytes": 1663
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteUserAPI.h",
+      "bytes": 4345
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTAppRemoteUserCapabilities.h",
+      "bytes": 438
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTConfiguration.h",
+      "bytes": 2602
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTError.h",
+      "bytes": 1129
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTLogin.h",
+      "bytes": 200
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTMacros.h",
+      "bytes": 5024
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTScope.h",
+      "bytes": 7392
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTSession.h",
+      "bytes": 890
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SPTSessionManager.h",
+      "bytes": 7649
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SpotifyAppRemote.h",
+      "bytes": 875
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Headers/SpotifyiOS.h",
+      "bytes": 120
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Info.plist",
+      "bytes": 766
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/Modules/module.modulemap",
+      "bytes": 100
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/PrivacyInfo.xcprivacy",
+      "bytes": 373
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64/SpotifyiOS.framework/SpotifyiOS",
+      "bytes": 326160
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemote.h",
+      "bytes": 11126
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteAlbum.h",
+      "bytes": 354
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteArtist.h",
+      "bytes": 352
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteCommon.h",
+      "bytes": 1248
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteConnectionParams.h",
+      "bytes": 2352
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteConnectivityAPI.h",
+      "bytes": 1756
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteConnectivityState.h",
+      "bytes": 360
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteContentAPI.h",
+      "bytes": 3354
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteContentItem.h",
+      "bytes": 1890
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteCrossfadeState.h",
+      "bytes": 471
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteImageAPI.h",
+      "bytes": 761
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteImageRepresentable.h",
+      "bytes": 463
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteLibraryState.h",
+      "bytes": 598
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemotePlaybackOptions.h",
+      "bytes": 875
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemotePlaybackRestrictions.h",
+      "bytes": 1081
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemotePlayerAPI.h",
+      "bytes": 10256
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemotePlayerState.h",
+      "bytes": 1332
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemotePodcastPlaybackSpeed.h",
+      "bytes": 408
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteTrack.h",
+      "bytes": 1663
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteUserAPI.h",
+      "bytes": 4345
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTAppRemoteUserCapabilities.h",
+      "bytes": 438
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTConfiguration.h",
+      "bytes": 2602
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTError.h",
+      "bytes": 1129
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTLogin.h",
+      "bytes": 200
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTMacros.h",
+      "bytes": 5024
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTScope.h",
+      "bytes": 7392
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTSession.h",
+      "bytes": 890
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SPTSessionManager.h",
+      "bytes": 7649
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SpotifyAppRemote.h",
+      "bytes": 875
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Headers/SpotifyiOS.h",
+      "bytes": 120
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Info.plist",
+      "bytes": 766
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/Modules/module.modulemap",
+      "bytes": 100
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/PrivacyInfo.xcprivacy",
+      "bytes": 373
+    },
+    {
+      "path": "SpotifyiOS.xcframework/ios-arm64_x86_64-simulator/SpotifyiOS.framework/SpotifyiOS",
+      "bytes": 590536
+    }
+  ]
+}

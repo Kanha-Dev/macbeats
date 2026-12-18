@@ -1,0 +1,2253 @@
+{
+  "schema": "MacBeatsMacTransfer/v1",
+  "product": "Mac Beats for macOS",
+  "delivery": "complete source project and relative local dependencies",
+  "includesPersonalLibraryData": true,
+  "files": [
+    {
+      "path": "Extension/README.md",
+      "bytes": 31671,
+      "sha256": "a640c96017f5174fde7b1eb7d41be545cad93c24f194d6c9c49fc052d669f29b"
+    },
+    {
+      "path": "Extension/bridge.test.mjs",
+      "bytes": 23082,
+      "sha256": "98c2c096e772a9a8eab5633475e4f94c9845d7bd0c8a8973961ebc2ed1914890"
+    },
+    {
+      "path": "Extension/content.js",
+      "bytes": 2730,
+      "sha256": "2a432cfdb5bd9822d8c975ef8f73d251b6818ff73eb14e183014cc9fa8c86d40"
+    },
+    {
+      "path": "Extension/lyrics-panel.js",
+      "bytes": 148733,
+      "sha256": "592421b1f2f42a8924f0477e859e415e942a2d93e4b398f569bdaf6d3fd869b2"
+    },
+    {
+      "path": "Extension/lyrics-protocol.js",
+      "bytes": 14691,
+      "sha256": "17024e0787130f50e7e34ab4661dcc4c88cbf7c901a1f430ef7fb10924f0dfba"
+    },
+    {
+      "path": "Extension/lyrics.test.mjs",
+      "bytes": 81797,
+      "sha256": "1ca5da932a05ba5326f3ef0f71ae19da201ecfdf00c840101716bef21e80d59f"
+    },
+    {
+      "path": "Extension/manifest.json",
+      "bytes": 1899,
+      "sha256": "e47a5195570b108773afe7aed75934a81afc130665a25e34640a1afa66c65612"
+    },
+    {
+      "path": "Extension/native-lyrics.js",
+      "bytes": 10074,
+      "sha256": "090469c4f91e91f8040b54e510301e8bf6d9bffd256279e24320002a8e8796c7"
+    },
+    {
+      "path": "Extension/native-lyrics.test.mjs",
+      "bytes": 19801,
+      "sha256": "8efec1bdfb27fe681ee492076011572c0b8d7b1722f010b6e7b8a7a7457aef9c"
+    },
+    {
+      "path": "Extension/page-controls.js",
+      "bytes": 7866,
+      "sha256": "badc5637470287667808e9c4917eaba06540dd69ca4da33b7daea622703bd2e9"
+    },
+    {
+      "path": "Extension/page-controls.test.mjs",
+      "bytes": 10810,
+      "sha256": "27ac01a78bd7a02be871835aa0e0c78b69a5d98fd20ae7dc63311d807978424b"
+    },
+    {
+      "path": "Extension/popup.css",
+      "bytes": 780,
+      "sha256": "a300b4975eaa1f83d2ff9015dac0f10e31492e441b18ded1028c25530024ea7e"
+    },
+    {
+      "path": "Extension/popup.html",
+      "bytes": 695,
+      "sha256": "46b5427ffa5ee4fa38855e9c404adb5cff804747dccc9607459f6f47f4d77ac2"
+    },
+    {
+      "path": "Extension/popup.js",
+      "bytes": 825,
+      "sha256": "972778b7fa2df2edbd6c539f8abe32ec34bfcaa69ca97a6781c58f447b022ed6"
+    },
+    {
+      "path": "Extension/probe.js",
+      "bytes": 12347,
+      "sha256": "072d13b754071cbb291f59793769124bd254f821450c6792267134940a0c2a09"
+    },
+    {
+      "path": "Extension/protocol.mjs",
+      "bytes": 9691,
+      "sha256": "23913130a4d81544d40678e01a746b297df9e1c37f44754e90b6f1ed3688d10b"
+    },
+    {
+      "path": "Extension/protocol.test.mjs",
+      "bytes": 5382,
+      "sha256": "2cdd9442e3a6afaf5a8e71ccea0c0ed643f273af0f411ef139b4668c9c567373"
+    },
+    {
+      "path": "Extension/tests/audit-clock.py",
+      "bytes": 4857,
+      "sha256": "e8b9e30a1ef1fa9dfacf5f1a7ee60ae2fc322715c8918c776c0831c5d86bc12a"
+    },
+    {
+      "path": "Extension/tests/browser-panel-preview.html",
+      "bytes": 8654,
+      "sha256": "41d3dbed09d9078edb72d22a7185ba714b016d43cfd1c22c05987f959409770f"
+    },
+    {
+      "path": "Extension/tests/browser-scenes-1.12.html",
+      "bytes": 8721,
+      "sha256": "f0346277d91810a61df341d4bd5cfdf7682abc4a1257980ffa05ce99b252e763"
+    },
+    {
+      "path": "Extension/tests/browser-word-art-1.13.html",
+      "bytes": 8760,
+      "sha256": "b0f29cb45fdc69ddb94ee2cbc1bac483ac01ab32f5fe2a45e66795a435f9c337"
+    },
+    {
+      "path": "Extension/tests/clock-tests.swift",
+      "bytes": 3306,
+      "sha256": "b2daa241a5df378ee81910c8b1a3cab84bb402f7087790512a3d1741b03b349a"
+    },
+    {
+      "path": "Extension/web-players.test.mjs",
+      "bytes": 21489,
+      "sha256": "bd4a09895e87e92b3a5989296e5223ab4034612a7769c681279f12b89b8b05bf"
+    },
+    {
+      "path": "Extension/web-probe.js",
+      "bytes": 15857,
+      "sha256": "69256489fcfe830a90c090084a8291aac75a6e7271515ddbcedcc7969a115f0d"
+    },
+    {
+      "path": "Extension/worker.mjs",
+      "bytes": 16508,
+      "sha256": "08523e1ce37a5d3abdc8bbe26a329c6129c002f89d552abfc4823ed03ee58de2"
+    },
+    {
+      "path": "MacBeats.xcodeproj/Configuration/AppIcon.icns",
+      "bytes": 481793,
+      "sha256": "5deb443b397cbbfba87098c5a81163abee4fcba6b60626c6f6cb90e19ca9edd1"
+    },
+    {
+      "path": "MacBeats.xcodeproj/Configuration/Info.plist",
+      "bytes": 1791,
+      "sha256": "db671199db8cd0dc7d00855024eea1049025aad666c2ffb1bcc529607a5e38d5"
+    },
+    {
+      "path": "MacBeats.xcodeproj/Configuration/PrivacyInfo.xcprivacy",
+      "bytes": 964,
+      "sha256": "20e5a1d1fb31d62c49835d51d0d27fbdf185c7aa78d0a3099eacfd26d4a36b77"
+    },
+    {
+      "path": "MacBeats.xcodeproj/Configuration/check-project.py",
+      "bytes": 9491,
+      "sha256": "d8ad2b66c95c8eee173deefa22da2ca9424c640c89ac821e453043ff59b5983f"
+    },
+    {
+      "path": "MacBeats.xcodeproj/README.md",
+      "bytes": 2767,
+      "sha256": "f92122617dfc9445425e9ec542f7aaaa9266960f805cec75e63d4641faaea3f3"
+    },
+    {
+      "path": "MacBeats.xcodeproj/project.pbxproj",
+      "bytes": 63327,
+      "sha256": "c094abb46c017be348a4fdac823b558bab4f9bbaf20c57baef911c664045a549"
+    },
+    {
+      "path": "MacBeats.xcodeproj/xcshareddata/xcschemes/Mac Beats.xcscheme",
+      "bytes": 2086,
+      "sha256": "fad24e3343b857b4110c9bf38d2829c78c06961ba62404750f2b812e8a8c9aa8"
+    },
+    {
+      "path": "Package.swift",
+      "bytes": 490,
+      "sha256": "3e8e9fe04f8fe5c505e29fe1649392d718a64680411130da2466760ccc9ea9eb"
+    },
+    {
+      "path": "PersonalData/MANIFEST.json",
+      "bytes": 763,
+      "sha256": "02e80306c622940d1eee49cfe0aa20bb885705acc67aaef588e4c2a0c84032e3"
+    },
+    {
+      "path": "PersonalData/Preferences.plist",
+      "bytes": 4441,
+      "sha256": "c07411a304182db4f38a27b58898a2da715ecbf3011ab0d616f72149c09abdac"
+    },
+    {
+      "path": "PersonalData/README.md",
+      "bytes": 877,
+      "sha256": "b761bc2aa16a7cd867e6cb8e911d20ba91b96d5497f6d605df55e78535b8f98c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8665,
+      "sha256": "11d9a95088e08fef8757127f103c0b82522d85472405137361ec1c913deddadb"
+    },
+    {
+      "path": "Release/Mac-Beats-1.56.0-universal2.dmg",
+      "bytes": 51093131,
+      "sha256": "77d531ad3d3b7e6e2086e86f80bdfb0c5779428ee4e561afe402e26c090c3b13"
+    },
+    {
+      "path": "Release/Mac-Beats-1.56.0-universal2.dmg.sha256",
+      "bytes": 98,
+      "sha256": "1e2492950ffee72fa4f32cc182fc8616950cf1ab92b1572a8237b05dd4b0be17"
+    },
+    {
+      "path": "Resources/AshPaint.png",
+      "bytes": 2763824,
+      "sha256": "34548242d4ba143641e08c0109090cc7afb6d28f8e312107be4ea3292a899980"
+    },
+    {
+      "path": "Resources/BlackPaint.png",
+      "bytes": 2659904,
+      "sha256": "ddce26bbca42c904b1080c7d88ff32d74b9e03a7e8cca0fcfb437fba3f560bd8"
+    },
+    {
+      "path": "Resources/BlueLockNoirPaint.png",
+      "bytes": 2490879,
+      "sha256": "331453fbf18cb30d2ef95796b3bb233b0157ad0d39956ccff547120432ef6230"
+    },
+    {
+      "path": "Resources/BluePaint.png",
+      "bytes": 3423803,
+      "sha256": "673508cff6f5d6841840b8bd332a58a30ac4b703c48a65d394bcfd60b4b2f8b3"
+    },
+    {
+      "path": "Resources/CharcoalPaint.png",
+      "bytes": 3672478,
+      "sha256": "0bdba9ff6f5f9b474bf09287dcfee1a27dfaae772a77bfc43dfab71902799c6a"
+    },
+    {
+      "path": "Resources/ChocolatePaint.png",
+      "bytes": 2146533,
+      "sha256": "cf50125943213f37c8aacfadcb472ec91bb2892a2626258883eadd5544cdd280"
+    },
+    {
+      "path": "Resources/GraphitePaint.png",
+      "bytes": 3123446,
+      "sha256": "c4b82f512bb341118756612edd8085d13f6b39783e5c8eb72ef04b82ff3e337e"
+    },
+    {
+      "path": "Resources/HaikyuuNoirPaint.png",
+      "bytes": 2793077,
+      "sha256": "b503dec7fc7bd172d9833639363ff47cef6e4a013f02989af64a2f0279d99455"
+    },
+    {
+      "path": "Resources/KarasunoFlag.png",
+      "bytes": 68045,
+      "sha256": "fd9916960af223d11b009bc43e3c7e8456800e329712ec137c684f8e1a0a4929"
+    },
+    {
+      "path": "Resources/ObsidianPaint.png",
+      "bytes": 2904290,
+      "sha256": "893c9591d66c3d324fb655be3341afe914e8c7008cb0a77b31647ace446c931a"
+    },
+    {
+      "path": "Resources/RedPaint.png",
+      "bytes": 3219823,
+      "sha256": "aa72a89437013107897995894c55346dd75bc453ac3062f1142d23eda79fa7c0"
+    },
+    {
+      "path": "Resources/SpiderNoirPaint.png",
+      "bytes": 2795240,
+      "sha256": "28748d1a1144a4072adc97e6f827d20b321712f18dd1b3c9ffe7382d68aa5ac1"
+    },
+    {
+      "path": "Resources/SpidermanPaint.png",
+      "bytes": 3372164,
+      "sha256": "72acc26226cf3cfac2d7ca061d67d317f416f989a96d0a1bb9fc038e70eec2ba"
+    },
+    {
+      "path": "Resources/SupermanPaint.png",
+      "bytes": 3379888,
+      "sha256": "773b81f1bc87eb68f1035a035f383c63da96a3562ce45ccec16d5550c6553fd7"
+    },
+    {
+      "path": "Resources/ThemeFonts/DelaGothicOne-OFL.txt",
+      "bytes": 4392,
+      "sha256": "c0014792d4f4abc0508c295b277f2b17ae44465c8dc88d12af9cea48279b5fda"
+    },
+    {
+      "path": "Resources/ThemeFonts/DelaGothicOne-Regular.ttf",
+      "bytes": 2508848,
+      "sha256": "4ff87a0965f1b0505e5a2c58424bc6ad3cff27e56a82f21c2fc9d6b0e3857ee2"
+    },
+    {
+      "path": "Resources/ThemeFonts/ReggaeOne-OFL.txt",
+      "bytes": 4483,
+      "sha256": "2756c3dcd85ad997b742330f91332fb478afad302708d4149f7bcd4600543ce2"
+    },
+    {
+      "path": "Resources/ThemeFonts/ReggaeOne-Regular.ttf",
+      "bytes": 2153256,
+      "sha256": "aebe62598732d76036f30ec11bb0ec5f68938e373a06d1b4ceb6b9cf1abf3db2"
+    },
+    {
+      "path": "Resources/ThemeFonts/SOURCES.json",
+      "bytes": 1685,
+      "sha256": "d842d104e6a20877923a2480c648f2bc789cbf0c1d6a28bf3e95f1d6f9129f82"
+    },
+    {
+      "path": "Resources/ThemeFonts/Teko-OFL.txt",
+      "bytes": 4385,
+      "sha256": "4a193c54e911c1e8194d4db657423f2527f54a1239f24cb67ecb09128dc9f065"
+    },
+    {
+      "path": "Resources/ThemeFonts/Teko-Variable.ttf",
+      "bytes": 292108,
+      "sha256": "d1321889f262bbbff632e7976349853399cd097b6f382d4b19790c915c13c1ae"
+    },
+    {
+      "path": "Resources/ThemeMotion/HinataSpikeVector-v1.pdf",
+      "bytes": 758191,
+      "sha256": "fcef5cc90ff3f0903211adba962b7deac6cae3c7fc56b817ee5708ef19de5c3d"
+    },
+    {
+      "path": "Resources/WhitePaint.png",
+      "bytes": 3058984,
+      "sha256": "41b150908340c51bbad31a353c12c4b48abe532ed3c8fa586efdf1a8f0604f35"
+    },
+    {
+      "path": "Sources/VerciBridge/main.swift",
+      "bytes": 30237,
+      "sha256": "d3a540a1f936b5be534c90482ab08beaf51b2360384479af99e5550f8ac04b07"
+    },
+    {
+      "path": "Sources/VerciClone/AmbientLightView.swift",
+      "bytes": 48346,
+      "sha256": "dc3c2dbb602184d9beb76eda6460f19a18969a60f0a3a00872a66e0b07f8675b"
+    },
+    {
+      "path": "Sources/VerciClone/AppSettings.swift",
+      "bytes": 56789,
+      "sha256": "7d96c4010cc19b6db0c80f061f931df329667162dd31aa78fb225a89350e205f"
+    },
+    {
+      "path": "Sources/VerciClone/ArtworkPalette.swift",
+      "bytes": 3498,
+      "sha256": "80cbcef5d9a35776a04881680a1cfc1c4bbd1ad7dd31373f59d46ebe8fb8ff09"
+    },
+    {
+      "path": "Sources/VerciClone/AudioEnergyAnalyzer.swift",
+      "bytes": 4057,
+      "sha256": "33952ba4ae8067d0a14653c7ff112c156b108d437ca861dd7dde4900c5d3c089"
+    },
+    {
+      "path": "Sources/VerciClone/BeatsDisplayRefresh.swift",
+      "bytes": 9470,
+      "sha256": "847ed961b7782122fb991f756e282c9860016c30a55430652dabc22fcc271354"
+    },
+    {
+      "path": "Sources/VerciClone/BrowserLyricsPublisher.swift",
+      "bytes": 11075,
+      "sha256": "b8bccc88c96186f53aa5ff49459319d4aa8bee59d41c8b57f004a69036810667"
+    },
+    {
+      "path": "Sources/VerciClone/ChromeAudioTap.swift",
+      "bytes": 20705,
+      "sha256": "13befe61fc540a764942b33663eb1d73ed7994e8e255ea5f583b31d456404e16"
+    },
+    {
+      "path": "Sources/VerciClone/ChromePlaybackReader.swift",
+      "bytes": 9173,
+      "sha256": "a273c8b348a4c310c100754a567dd56db7f4404e7dc785aaf4ab29e4b30fbae1"
+    },
+    {
+      "path": "Sources/VerciClone/CoalescedMainRefresh.swift",
+      "bytes": 905,
+      "sha256": "d12ae1d3d56d5fd15b47dbdcdc77464aef5a49983d8db1297c8f806b1870316f"
+    },
+    {
+      "path": "Sources/VerciClone/ConstellationRenderer.swift",
+      "bytes": 270680,
+      "sha256": "b9bb00d4a0107e9d342f17e27907d622356240703f8c0adbbd953c648866d309"
+    },
+    {
+      "path": "Sources/VerciClone/DisplayTopology.swift",
+      "bytes": 7517,
+      "sha256": "8825c4e5f1ba5914934eeadae87950eab1b4adc2d9768e45335a5e45238ed2a1"
+    },
+    {
+      "path": "Sources/VerciClone/ImmersiveSceneLayout.swift",
+      "bytes": 2411,
+      "sha256": "643513ca99cc26bfca82748106752bae48b6c1a34102c8d691ac43fc8218fe1d"
+    },
+    {
+      "path": "Sources/VerciClone/LiveLyricsPresentation.swift",
+      "bytes": 5245,
+      "sha256": "1ed53d3d5a41ac3cd6bd4c43fd80a19c7daf4510d1a854316761560faab9a635"
+    },
+    {
+      "path": "Sources/VerciClone/LockModeTransition.swift",
+      "bytes": 16366,
+      "sha256": "313fb98c266a5617d3a397796533c5c9be185cc073be5b81d30c4ae5ed2160d6"
+    },
+    {
+      "path": "Sources/VerciClone/LockScreenSpace.swift",
+      "bytes": 3130,
+      "sha256": "9f4376eb352b440bb4d67ac82b42744c71d607beaac9e478613efd7cb2fc8ee3"
+    },
+    {
+      "path": "Sources/VerciClone/LumnDashboard.swift",
+      "bytes": 3531,
+      "sha256": "6745ceed8ce2fcde53d366738435fef22ebf5c1c5b96badc0d7500723cd17bde"
+    },
+    {
+      "path": "Sources/VerciClone/LyricBackdropArtwork.swift",
+      "bytes": 14488,
+      "sha256": "41d2189896b2d7b0c57cbe309beda433981a7424a962f2c8f0ea5edbd66f449a"
+    },
+    {
+      "path": "Sources/VerciClone/LyricBackdropScene.swift",
+      "bytes": 6427,
+      "sha256": "d311f511a76646fd02efa3a46685944bf4adbee86bfcf1db7f8d1a686f628884"
+    },
+    {
+      "path": "Sources/VerciClone/LyricRenderer.swift",
+      "bytes": 106151,
+      "sha256": "d92c376e123c74f23109f2d5ac249e71a7ed7961544aec73fb568c1d0629c30c"
+    },
+    {
+      "path": "Sources/VerciClone/LyricRomanizer.swift",
+      "bytes": 15379,
+      "sha256": "fc7a3af4d4e7854ffa1c3c88aacf4f4d610f2c5a9ee83ba7b2a05af3e89e72b8"
+    },
+    {
+      "path": "Sources/VerciClone/LyricSceneWallpaper.swift",
+      "bytes": 68009,
+      "sha256": "ae13c9b0f05c8244ef387ba39f2d1109a76117efd2737ead42a968d3f4f61cc5"
+    },
+    {
+      "path": "Sources/VerciClone/LyricSourcePolicy.swift",
+      "bytes": 43342,
+      "sha256": "7984347546df6db022b66914d15c0a98b79981daaabfdc06396e30b0c45d0f1f"
+    },
+    {
+      "path": "Sources/VerciClone/LyricsModels.swift",
+      "bytes": 62525,
+      "sha256": "2f6e81e9c892c5c8280d60497106ca26c07459ad702a9bde7575a1771054e57b"
+    },
+    {
+      "path": "Sources/VerciClone/LyricsProvider.swift",
+      "bytes": 66301,
+      "sha256": "9f4356a42fab78c32397a51356cb1a52e66a7f8ba2a6734d0770da2458263d28"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsAppTheme.swift",
+      "bytes": 53144,
+      "sha256": "02a6bee93a05e2ce25daa573d84f1c1b120f01f71596960ec4cc95c86fcc6858"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsAppThemeTransition.swift",
+      "bytes": 14591,
+      "sha256": "daebd6c91f3a639caa5da3b72bdd57133bd82886f21d06070b8edde764930905"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsAppearanceGalleries.swift",
+      "bytes": 60128,
+      "sha256": "802d1808369c3cd4fc94c6b6e373cd906c485fb8eb37c0ba29981d5aa22e46db"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsApplicationLifecycle.swift",
+      "bytes": 2049,
+      "sha256": "7a04e5a32b8752f73ee046e73a1fbbd5003e6c3a0685e5f589c958bcf7b2f04e"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsChromeSetup.swift",
+      "bytes": 9875,
+      "sha256": "defc597914e5609054bfaa7f7e2442120559f12e7f9124db13025a194d4a3d31"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsDisplayLyricModeSettings.swift",
+      "bytes": 24421,
+      "sha256": "2aecf9cae39fe3a3fa16bebf1af350b127f8649e04f641c0e23a55461f91a10f"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsDisplaySettingsSharing.swift",
+      "bytes": 2457,
+      "sha256": "649ca967a7ce9796295244f1ea8e12b85c545442123d8d187a1f11a192582f4e"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsLockControls.swift",
+      "bytes": 75480,
+      "sha256": "e525edc409cb36d5e8b430e72197f8f842d5689dfeecdc2298d51d9b29b8b6be"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsLyricModeView.swift",
+      "bytes": 77219,
+      "sha256": "3f8158053cb57c8ab753065085063fbeb7d77d068ca56c60c2af0caa9bcf1797"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsModePreview.swift",
+      "bytes": 13167,
+      "sha256": "a2051af873e0c10454c75337a1ccb61658c1bab32cd418f58b9bdbaefd55d1b1"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsOnboarding.swift",
+      "bytes": 53923,
+      "sha256": "65fe6ebeb68591af24d7515c1dbb41baf681ca8ab6c731386965c6ba6c52b0fa"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsSettingsInspector.swift",
+      "bytes": 12790,
+      "sha256": "624ce3162c874a5c1cd0b1eb1ff9cabc12fc714d7733a6d70e376e4d84a6accf"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsSettingsPreviews.swift",
+      "bytes": 23014,
+      "sha256": "eacbd40d208cf3c90ce7293b1f9ea672c43669fb8638f9c7fb58af5ab410156b"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsSongProgress.swift",
+      "bytes": 7318,
+      "sha256": "1ac5a3bbe05708a432d58f2d39081e3961294565cddeda0b078366972d9ae315"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsStatusMenu.swift",
+      "bytes": 8026,
+      "sha256": "b3365e2c526b2f6760d7a1fa44527d1d195ea88c52c53c507d8688b72cf13046"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtwork.swift",
+      "bytes": 8231,
+      "sha256": "d1bdbd11631b874dc8c8678543d85bbafb6ad1658163926892f32da1a81293e4"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkArcaneClicks.swift",
+      "bytes": 6993,
+      "sha256": "bf48dd8b29285606c6931d8269b265c44898719eefc9204b67910c980e32d8f5"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkBlueLock.swift",
+      "bytes": 20587,
+      "sha256": "83cddc2ab6685416064def0aef789ec5e412b4b1f7472c2d01f14c246188d82a"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkBlueLockPuzzles.swift",
+      "bytes": 6481,
+      "sha256": "e597687a99097e3f005164fdb0173a0be149a94574754f5f6a09afb5e09fc966"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkBlueLockSketch.swift",
+      "bytes": 48742,
+      "sha256": "b110aca6f027442c51afb6dbf635c03e26ad9dd7b1eb553bd6f20254198e1e01"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkBrand.swift",
+      "bytes": 12998,
+      "sha256": "f6033e7fd695829adf7d0e4bbf0b058f08436305fb4d6177182c77b1febbd309"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkConstellation.swift",
+      "bytes": 19006,
+      "sha256": "0b5b3b7eea2ffaa346b97f269a2b2e03e4e56075b85d066edfbc163ae03af077"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkFullmetal.swift",
+      "bytes": 19416,
+      "sha256": "ab47679bd6e15fd6b980275dff66f14d5cc190afe3f835defc2ecba719b78a40"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkHaikyuu.swift",
+      "bytes": 27854,
+      "sha256": "ec1cf53b931576ea60a0c3e6e5998e172726b1b7e44fc70cea821c3c4c0a2479"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkHeroClicks.swift",
+      "bytes": 18386,
+      "sha256": "347784b011a85edc1c7d8c0dfabfff24bbb91ac7e06d1c6d86cb8969002d0d9a"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkHinata.swift",
+      "bytes": 20457,
+      "sha256": "8200e658730d659ef385d01e9a97bb4de430fced523fedf34361505eefa8bd0a"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkInteraction.swift",
+      "bytes": 20802,
+      "sha256": "99fb92712c0e070f8b9de000cd803630db0937b852fd1294be0b40b91d32f12b"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkMotion.swift",
+      "bytes": 20518,
+      "sha256": "824677d78ec74487faadc9ac69622393ffc2ff7e91878acf36772c9a4ecf7cec"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkNaruto.swift",
+      "bytes": 15235,
+      "sha256": "9d39d246cab6fa99012a637ef3a435b85ad8b6b62043bf5d86335d354932e53e"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkSpiderClicks.swift",
+      "bytes": 6426,
+      "sha256": "cc380c68010855a8c9c5ed9a53e05c4e17c67b3998dd12600b943f5841d674eb"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkSpiderman.swift",
+      "bytes": 9593,
+      "sha256": "450d4cef123091634c81e1a14c6d5e8f3e317250a653c3f1a2034bb6501d8c3e"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkSportsClicks.swift",
+      "bytes": 15635,
+      "sha256": "adcbb09b8a43a78161c8632c39fdb777423883fe40461e35a9f490db18b10e9d"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkSuperman.swift",
+      "bytes": 24688,
+      "sha256": "7f46c45f4ab8a7bfba5f98c3bb2c1457181937742d6e09432bab948194a5e26b"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeArtworkVisual.swift",
+      "bytes": 13255,
+      "sha256": "639e557eb3c1b35fce937dabb33c30a81bb6353e5a89cf01a05266659e640628"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsThemeIllustration.swift",
+      "bytes": 17012,
+      "sha256": "5a720f5f0a04bad4b46744f98010b7e6fabbe482ac32d0d20b1cf1c297965209"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsWallpaperLibrary.swift",
+      "bytes": 7040,
+      "sha256": "c94c2e7c52ea9b06caca04046a1da9e134ada7e519a8743fe7d4659950272fa4"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsWallpaperStudio.swift",
+      "bytes": 8932,
+      "sha256": "dcbb3fe1b8444f67946e7cff04d50c9304b71d22b4a0f7a3f71fc511e2085a75"
+    },
+    {
+      "path": "Sources/VerciClone/MacBeatsWindow.swift",
+      "bytes": 122248,
+      "sha256": "d14a581e097bd12a4b9d180351914bbfa453112b15cee9f193ee1a84879efd0c"
+    },
+    {
+      "path": "Sources/VerciClone/MusicPlaybackRouter.swift",
+      "bytes": 5096,
+      "sha256": "a80b4e295f7ad4b860ff9a77b0471460e8f2b68489391ac8ac8383c939e5d39d"
+    },
+    {
+      "path": "Sources/VerciClone/NativeMusicPlayers.swift",
+      "bytes": 27855,
+      "sha256": "230728a0db129805c5583271ce128dc0b90e31331cd2c3f44e3673e0b43c61b9"
+    },
+    {
+      "path": "Sources/VerciClone/NativeYouTubeLyrics.swift",
+      "bytes": 6416,
+      "sha256": "252585f213fd3b17da07b522bb1cc4f6a9db104b4060d2f67c9499291f8c9df3"
+    },
+    {
+      "path": "Sources/VerciClone/OverlayController.swift",
+      "bytes": 38578,
+      "sha256": "3a4d4ac6071eedae89a47a616e436a4baf4932fa31f796e74504a87b31b038e3"
+    },
+    {
+      "path": "Sources/VerciClone/PlaybackCoordinator.swift",
+      "bytes": 97171,
+      "sha256": "9729667021090be16bd837c527be8cfe3084e76d40f23401d3277becb9d75ff2"
+    },
+    {
+      "path": "Sources/VerciClone/PlaybackPollingCadence.swift",
+      "bytes": 682,
+      "sha256": "45ae186761849dd835853f6b885c6ac6181071a9c70ffdaa089f2d252bf8f273"
+    },
+    {
+      "path": "Sources/VerciClone/QRCLyricsParser.swift",
+      "bytes": 9302,
+      "sha256": "c56694897fb05be089acbbd7074c2b07dfb20d170690e71d559186362aeaee54"
+    },
+    {
+      "path": "Sources/VerciClone/RuntimeMetalView.swift",
+      "bytes": 22916,
+      "sha256": "6cdb03b0fa4ef8e6272b9ea07a58914af66b79ddab236c881f7d0ef77d79da9e"
+    },
+    {
+      "path": "Sources/VerciClone/SafariMusicPlayers.swift",
+      "bytes": 37678,
+      "sha256": "130b70ddecb50c04b08783cf775e6e5d165ac51a7122a8f70eae7720a0081e9b"
+    },
+    {
+      "path": "Sources/VerciClone/SuppliedLyricReadings.swift",
+      "bytes": 13380,
+      "sha256": "8e9eb7e3c36b08df6f2370348f18db9d893f3fabe9f9e4eced5cb145a47df270"
+    },
+    {
+      "path": "Sources/VerciClone/TTMLLyricsParser.swift",
+      "bytes": 14375,
+      "sha256": "c406500052a167fd627efa4ebe8863f5717c758686017244d832b240b0d4958b"
+    },
+    {
+      "path": "Sources/VerciClone/WordVisualMap.swift",
+      "bytes": 29636,
+      "sha256": "94c37026666f0caf0d447702ceb01e7f71ff135423b52939caeba26e22c044a7"
+    },
+    {
+      "path": "Sources/VerciClone/main.swift",
+      "bytes": 15051,
+      "sha256": "d7be6ffae16f953db5f56ef19ccf5e6e7899bf3cdefb7ad6dc5dc63b2a6e39bf"
+    },
+    {
+      "path": "Tests/VerciCoreTests/LyricsTests.swift",
+      "bytes": 59814,
+      "sha256": "0d9a73926304b64c6dda538ee4d0e4c8d8db205fa7062b9513778c20b1189139"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 19580,
+      "sha256": "34b06df4ea165f1db50350ef491116a57228ef8a1a51bcbdd8acc685aeb21c7c"
+    },
+    {
+      "path": "docs/CLEANUP.md",
+      "bytes": 4868,
+      "sha256": "db44b947e13707b57adb8082d2c9c83bfd1db15f4525b1314abc2cdd815e78f8"
+    },
+    {
+      "path": "docs/RELEASING.md",
+      "bytes": 4251,
+      "sha256": "2f7051148076d07bcd83d4747c271667e7981f4896afaa939d24694c5e825cc4"
+    },
+    {
+      "path": "docs/SAFARI.md",
+      "bytes": 3902,
+      "sha256": "3319242488f3ded916780304b8a2caca469e4a46636ec45bfd2ee93b5e27f640"
+    },
+    {
+      "path": "docs/SHIP-READINESS.md",
+      "bytes": 1871,
+      "sha256": "dca95f64627ae38dc431b7e527afec133799b288f926e1bc61ccfca3e4b9da3f"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "bytes": 16693,
+      "sha256": "8a29241834468e6e12f31657f2e8324c506076453b64f40d6d0a66ada66e7a79"
+    },
+    {
+      "path": "docs/assets/blue-lock-puzzles-1.35/references.json",
+      "bytes": 712,
+      "sha256": "9d58d2456dff747a0685330d841c7466615ff1d8b1200500a3d5470258154f45"
+    },
+    {
+      "path": "docs/assets/blue-lock-reference-1.32/README.md",
+      "bytes": 1361,
+      "sha256": "71ff2fe6e859f3f44e2695ce061d9a6e63c63c628469c6c9cf19ac6ccc70955f"
+    },
+    {
+      "path": "docs/assets/blue-lock-reference-1.32/TraceReference.swift",
+      "bytes": 4005,
+      "sha256": "c80bf3b9b7fa459f6e5ec685219d945d8a8127b3dc292de95b23e0d8668fb92b"
+    },
+    {
+      "path": "docs/assets/blue-lock-reference-1.32/expected-encoded.json",
+      "bytes": 40621,
+      "sha256": "91dfa063d64072a98b4ec8b8c3f179c0a7baf7f96f612f4e801213097e34c5c2"
+    },
+    {
+      "path": "docs/assets/blue-lock-reference-1.32/isagi-photo.png",
+      "bytes": 259641,
+      "sha256": "2f29ea76520663b397282328ba4dd2fb545b95a476150f4114b7341324f3fcb4"
+    },
+    {
+      "path": "docs/assets/blue-lock-reference-1.32/regenerate-vectors.py",
+      "bytes": 3854,
+      "sha256": "0cf05f932e6a0e4350e899b09a50d5aa7a8de4eaa60d3b7390e4775fce8cfd13"
+    },
+    {
+      "path": "docs/assets/blue-lock-reference-1.32/selected-portrait-sketch.svg",
+      "bytes": 174568,
+      "sha256": "77a368a5b2f270483cfcde0b3011e19102f0f2f80d168ea112d677b840e13e59"
+    },
+    {
+      "path": "docs/assets/hinata-reference-1.35/CourtPlate.png",
+      "bytes": 1608774,
+      "sha256": "76d2f84384ba56e459e696195842a2521766e3692f9498454078f73e3d5af351"
+    },
+    {
+      "path": "docs/assets/hinata-reference-1.35/HinataSpikeAtlas-v2.png",
+      "bytes": 869536,
+      "sha256": "c4fd568171a3e18cf9ca5b4621414be5c61a1cc3ecee4c0b5180267aa0fb53b5"
+    },
+    {
+      "path": "docs/assets/hinata-reference-1.35/atlas-v1-prompt.txt",
+      "bytes": 3649,
+      "sha256": "50b6bb9a9dca4d863ffb453ba529fd61d7d1a371608d77fc1fc2eb26c282f594"
+    },
+    {
+      "path": "docs/assets/hinata-reference-1.35/atlas-v2-cleanup-prompt.txt",
+      "bytes": 1458,
+      "sha256": "1f9a1044effafe7d7fb55f96bd2da26f01328e05fce8367e23f80161f839e5f5"
+    },
+    {
+      "path": "docs/assets/hinata-reference-1.35/court-plate-prompt.txt",
+      "bytes": 807,
+      "sha256": "7c0c42f7fa84be243f8972a5c9d0138a6fdad3470cd2e19d30e5d72da99a1558"
+    },
+    {
+      "path": "docs/assets/hinata-reference-1.35/court-plate-provenance.json",
+      "bytes": 743,
+      "sha256": "911f87f586afbd55279ba59178c6c660d4d725082081890723b5986fc62c9897"
+    },
+    {
+      "path": "docs/assets/hinata-reference-1.35/hinata-reference-1.png",
+      "bytes": 220469,
+      "sha256": "f179fe946c3601465b2677c25f5c96fc99e99137d2f0f983104072f13fcde258"
+    },
+    {
+      "path": "docs/assets/hinata-reference-1.35/hinata-reference-2.png",
+      "bytes": 479202,
+      "sha256": "aeb56c483d05eda3f55e140823eb94d460dcd0219fa768ea26339881fa97debf"
+    },
+    {
+      "path": "docs/assets/hinata-reference-1.35/hinata-reference-3.png",
+      "bytes": 559259,
+      "sha256": "40875b3cc14f8a989527d73b7338a915247809b3343ff599d6531a8a609a13e0"
+    },
+    {
+      "path": "docs/assets/hinata-reference-1.35/hinata-reference-4.png",
+      "bytes": 356134,
+      "sha256": "b017103ddc6ba35a671706d29af15a7f47c2f2042a3141b0cdf150b69bfe7053"
+    },
+    {
+      "path": "docs/assets/hinata-reference-1.35/provenance.json",
+      "bytes": 900,
+      "sha256": "fef560704d1e20cf57db3646dabbe0be2054973b9439255ed05b23fdff9d6f02"
+    },
+    {
+      "path": "docs/assets/hinata-reference-1.35/references.json",
+      "bytes": 761,
+      "sha256": "08b3893fde12ccf25713f155f2f0d4648f8411042d65a442834bb1dd35998ae8"
+    },
+    {
+      "path": "docs/assets/hinata-reference-1.36/README.txt",
+      "bytes": 1450,
+      "sha256": "5f023e807ae49ad81179b9ae2263b5fe8f71edc484258e299938fb07062ef09f"
+    },
+    {
+      "path": "docs/assets/hinata-reference-1.36/vectorization.json",
+      "bytes": 1459,
+      "sha256": "cdf954479146d17e4b278851ba5256bf128ca248d0a81f8a9439656681ad252d"
+    },
+    {
+      "path": "docs/assets/paint-assets-1.5.json",
+      "bytes": 1968,
+      "sha256": "225308fac1a48280c919c759e23f120b4407984f865d3adc318448b37196181e"
+    },
+    {
+      "path": "docs/assets/paint-assets.json",
+      "bytes": 1255,
+      "sha256": "cbb7bc42a031f9dbfd20f12919cec54d48b8424bdfc3374942aa1372530f2d64"
+    },
+    {
+      "path": "docs/assets/paint-prompts-1.5.json",
+      "bytes": 5561,
+      "sha256": "a7095cc8e83910405180bef6c38a99f13e1ad423662814b0d5cd2d3db3e58b58"
+    },
+    {
+      "path": "docs/assets/paint-prompts.json",
+      "bytes": 3426,
+      "sha256": "237fa7823658234f6032194b78904ff4ffbe16748d34cbccd1d7deb330670e58"
+    },
+    {
+      "path": "docs/assets/refresh-art-1.40/blue-lock-wallpapers.png",
+      "bytes": 306168,
+      "sha256": "59d3e022264ccdbb51430f62d548b0f9b6d46ac83577456433a2c91d0a28a14a"
+    },
+    {
+      "path": "docs/assets/refresh-art-1.40/final-artwork.png",
+      "bytes": 396698,
+      "sha256": "c218a3388b0d9cb07502cdf2d0f51edbccf9153ab4089dfa65fa9369662d2bc1"
+    },
+    {
+      "path": "docs/assets/refresh-art-1.40/superman-wallpapers.png",
+      "bytes": 305128,
+      "sha256": "fe70570d5dd2f6af00f851b46f9319ff7d4446b99b00cfc26209732da67dc3a4"
+    },
+    {
+      "path": "docs/assets/refresh-art-1.40/wallpaper-reference-study.json",
+      "bytes": 2695,
+      "sha256": "d0c3c17ef825d8e847affd79624f3efe275e93439f2943d29d23494bffe0e5ca"
+    },
+    {
+      "path": "docs/assets/release-1.38/blue-lock.mp4",
+      "bytes": 165360,
+      "sha256": "e146c0f492b1157a7e2a6022a7b35e7ef1ad76f45410118201d6c1aa132cc592"
+    },
+    {
+      "path": "docs/assets/release-1.38/dawn-of-hope.mp4",
+      "bytes": 319551,
+      "sha256": "8e4f6ebaf7d9f96ab910fde6e152081c022038a458ac64673ce675515a9e8f62"
+    },
+    {
+      "path": "docs/assets/release-1.38/final-art-motion.png",
+      "bytes": 251460,
+      "sha256": "5749e60ce6da9945a720d03b94be8b31fbd7e725f5ef1a320f7060fab8fc114c"
+    },
+    {
+      "path": "docs/assets/release-1.38/matching-scenes.png",
+      "bytes": 1339759,
+      "sha256": "32925e541f61610bf93f424baed90f3bb29186127bc9479aba2cd23a3dbd824f"
+    },
+    {
+      "path": "docs/design/ARTWORK-PROVENANCE.md",
+      "bytes": 2715,
+      "sha256": "67ec87cf73614c812ace2c7db4de3a29a8b63c335a0c533c936fdf266b378626"
+    },
+    {
+      "path": "docs/design/MOTION-AUDIT-1.46.md",
+      "bytes": 3063,
+      "sha256": "07ddc3eaee929c58abb17ebfee1d63a0c9a31d3b3c4a25401962d24dd774b648"
+    },
+    {
+      "path": "docs/design/STYLE-OPTIONS-1.48.md",
+      "bytes": 3201,
+      "sha256": "df3eb7a76f108ac15ac40b652f471d7bca8082ed0ca644330a5d4b51d1e084ab"
+    },
+    {
+      "path": "docs/design/STYLE-POLISH-1.47.md",
+      "bytes": 8354,
+      "sha256": "73207453aa3df57177d77e21bfc078e98ed9e64c0f61caa981d647447e03a609"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.38.md",
+      "bytes": 2812,
+      "sha256": "2ec06f3c657f15175c8f55570b9e1928833fb6601acbc28ce906e780553f17f4"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.40.md",
+      "bytes": 3565,
+      "sha256": "3cf696ecb351b27a6e411953e049f86ebebf12d22acb5e8f514ca5961b7f1c04"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.41.md",
+      "bytes": 3817,
+      "sha256": "88d07b72d2d6ac1c847d97810915314fc5662ecae49b80b2bffed1434fb4eff5"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.42.md",
+      "bytes": 1775,
+      "sha256": "3220e0e5d37da637c806951cc1ad346cbd90e398dd706c6a06058851297a155d"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.43.md",
+      "bytes": 1091,
+      "sha256": "1b1805f6c809fb249a40548229f738092a461b12574200195912417cd99a89e5"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.44.md",
+      "bytes": 1461,
+      "sha256": "0e0e078680216a4705cac653530bb71ade20a56ef1c4ddc1217fd7fa4e80ed36"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.45.md",
+      "bytes": 1368,
+      "sha256": "5d1c5ec57dd9c4b394d64b1c1f11c198961a8f848f37e0508eecd15cd9db6de6"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.46.md",
+      "bytes": 2636,
+      "sha256": "d3430f0319c620f23799d81b049590b2dccd8c04d470623688a8336b47c68bba"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.47.md",
+      "bytes": 2005,
+      "sha256": "203016513115cccd705669d25092041e51adfaf585ca8f625a5e97765406b5d3"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.48.md",
+      "bytes": 2028,
+      "sha256": "bac87432f0ebce2f1f9da55a077b528102dc70b382e46298581fd696d8cbb41b"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.49.md",
+      "bytes": 1713,
+      "sha256": "71bfd72333a84a78a2ce3757efc243380c77cc4f42e23a7928c0212a84588c54"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.50.md",
+      "bytes": 1673,
+      "sha256": "3c5e0bca40491ecc8eb5fd0992736ece179a9963f138e3f82cf5c92c155f913b"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.51.md",
+      "bytes": 1340,
+      "sha256": "21f33ac5da333152c16926cecadccf2c31980e7885e4a9951cf18ff44b554cf8"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.52.md",
+      "bytes": 796,
+      "sha256": "3f7c9d76033bcd4b2c4c173f3d2ff3c4509558f700cc5aa5dd0c33d0c8f07e5b"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.53.md",
+      "bytes": 2202,
+      "sha256": "3ffb935b0c7550d49d1e95a0024b5b885fa227d8e99cbf2d9ece8ddd9629a797"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.54.md",
+      "bytes": 854,
+      "sha256": "6b27a1e6b4f4fccf3acbd7ffcbfc88c8487ccef7a7a129ed2bb27e72851c5a32"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.55.md",
+      "bytes": 1184,
+      "sha256": "d39aec94bb1d621100c4e50775fb4560ed669395ee77249ac4c47bfd61c77a1a"
+    },
+    {
+      "path": "docs/releases/mac-beats-1.56.md",
+      "bytes": 1209,
+      "sha256": "41316a931ccfdcaec6f40db36e65f5e7deaf9f61057ae95ad55a9bc34475bf63"
+    },
+    {
+      "path": "docs/validation/mac-beats-1.51.json",
+      "bytes": 2085,
+      "sha256": "ab5813225ad91c062945013e76f434979517807d62cd4593cd5527c3b9f45e72"
+    },
+    {
+      "path": "docs/validation/mac-beats-1.52.json",
+      "bytes": 1485,
+      "sha256": "cc94bff488af6c2efa8dc34717d7c50c7e6e64b8875b3669106345142fb09a4b"
+    },
+    {
+      "path": "docs/validation/mac-beats-1.53.json",
+      "bytes": 18328,
+      "sha256": "6aa839f90b67bb505a0ef45a2281ae7f8f19c2633791ad881bcbd59aea7c8d28"
+    },
+    {
+      "path": "docs/validation/mac-beats-1.54.json",
+      "bytes": 19156,
+      "sha256": "d4d0fbc772d645c0aeb493e905f863ab27c9359264dd51c6cff3242c9799a590"
+    },
+    {
+      "path": "docs/validation/mac-beats-1.55.json",
+      "bytes": 29001,
+      "sha256": "91b90a0fe893b76cb1bea63230cae96282d0e0dcb5c8575504a3c95ae4e683b1"
+    },
+    {
+      "path": "docs/validation/mac-beats-1.56.json",
+      "bytes": 27902,
+      "sha256": "8bb5757ce181379e6c6dcecd93cdd3120d544dbd62d06c7679fc8b941c393540"
+    },
+    {
+      "path": "scripts/build-app.sh",
+      "bytes": 4251,
+      "sha256": "1b48f9b1f1c677ae18ae89bdef0df5efd467db8fb265f46f4446c87ea6bb8554"
+    },
+    {
+      "path": "scripts/generate-macos-project.py",
+      "bytes": 16976,
+      "sha256": "c2817b0508d168a2c016b4f6ae23d7bbb13350fd154cab2503251106d0c774df"
+    },
+    {
+      "path": "scripts/install-app.sh",
+      "bytes": 2788,
+      "sha256": "dcdcc0b2f2974308c54e2114d4d5c8c5a293589abe45426a08c153087326b29d"
+    },
+    {
+      "path": "scripts/make-icon.swift",
+      "bytes": 2005,
+      "sha256": "2571485b50a85a1e84ec289342f70196b13f41a348748c31a97e6c931d7e8dcf"
+    },
+    {
+      "path": "scripts/package-dmg.py",
+      "bytes": 23190,
+      "sha256": "a16dcfd20da42885dd7f855ee1dfee5eded17e7cfe603007d26e9ffc90ea78db"
+    },
+    {
+      "path": "scripts/package-dmg.sh",
+      "bytes": 86,
+      "sha256": "530bc09166089da1a5cb9f9a5ad4762c4c73d7b583ae48b4aee822710a786d66"
+    },
+    {
+      "path": "scripts/personal-data-assets.swift",
+      "bytes": 4933,
+      "sha256": "c7821611aedcd8c0f59bad343103f1fe05d5622ae3f5145a523d209f81fca57b"
+    },
+    {
+      "path": "scripts/prepare-chrome-extension.swift",
+      "bytes": 998,
+      "sha256": "bbe00c549222c79cde287920d942b82a83d983a40dc2d9692a299b3c8f709de7"
+    },
+    {
+      "path": "scripts/prepare-clean-transfer.py",
+      "bytes": 15539,
+      "sha256": "0a259b83af24961fcb585844b6a6a79db3dba8282595c7ffcb986723b152b5a9"
+    },
+    {
+      "path": "scripts/register-chrome-host.py",
+      "bytes": 2743,
+      "sha256": "5d404ef3852ea6e53a7408bb3e2eb6276a80b61e3cb03417272816d81cf01d55"
+    },
+    {
+      "path": "scripts/stop-app.swift",
+      "bytes": 453,
+      "sha256": "a96cf716b1977c2a9e070291882fdadd0d1568602879a3520820e486bb842609"
+    },
+    {
+      "path": "scripts/test-album-wallpaper.sh",
+      "bytes": 2284,
+      "sha256": "12fd96ef1757374e53e025e774abb4e4f8ee6058f988d1ed0db4d8e0df94d248"
+    },
+    {
+      "path": "scripts/test-album-wallpaper.swift",
+      "bytes": 12600,
+      "sha256": "75ea2b59ed9da20eb97c35d191041024c2fc9cb79e54be7a38d6da2855827cc8"
+    },
+    {
+      "path": "scripts/test-ambient-preview-canvas.sh",
+      "bytes": 1151,
+      "sha256": "312fe974cb609014c53a4f6ad16224518807865d3408cc014ff3513d469e5994"
+    },
+    {
+      "path": "scripts/test-ambient-preview-canvas.swift",
+      "bytes": 9361,
+      "sha256": "4439981aba5fdfbffb930d0d8a76ecbd42c020a56b6de4641b72761f453a2dd7"
+    },
+    {
+      "path": "scripts/test-app-theme-transition.sh",
+      "bytes": 1062,
+      "sha256": "441efd78887fe9023dd1d47dffc64d551019add14de57d7ecca25b7f78386648"
+    },
+    {
+      "path": "scripts/test-app-theme-transition.swift",
+      "bytes": 9091,
+      "sha256": "16264a909a29d896ea0f0b0466d719b5245704862bfc494aafd0a4cba22a6e32"
+    },
+    {
+      "path": "scripts/test-app-themes.sh",
+      "bytes": 3408,
+      "sha256": "4f04b62a2280b9d12e660805b0baf844a7b3e45acdedb6a87e43a3d3cfb9fea8"
+    },
+    {
+      "path": "scripts/test-app-themes.swift",
+      "bytes": 42742,
+      "sha256": "ecd6d366e9ba5b12465bc01b51a5b9ab70051b0e854b1800e6bf5a92bf061220"
+    },
+    {
+      "path": "scripts/test-appearance-galleries.sh",
+      "bytes": 3090,
+      "sha256": "1ef70f02b0398aff94e6d00ec5f8b1997c5c231add629d2310ffd027336c66a9"
+    },
+    {
+      "path": "scripts/test-appearance-galleries.swift",
+      "bytes": 28275,
+      "sha256": "cad5b513ceabca2364241ef2b16c07c586fb8e1de5d043067c73fad37574b722"
+    },
+    {
+      "path": "scripts/test-artwork.sh",
+      "bytes": 379,
+      "sha256": "eb09e36c9331b2b8f2912082492f1d1b5d5f2f88ae4e610d025f7756acb13c5e"
+    },
+    {
+      "path": "scripts/test-artwork.swift",
+      "bytes": 3877,
+      "sha256": "b5b92133fe2499bdbf1777a8adeb7994026cb7b2d90a05acee4b0ef830d5e1ac"
+    },
+    {
+      "path": "scripts/test-audio-lifecycle.sh",
+      "bytes": 412,
+      "sha256": "a21e974567fdea48707c5151ca075624be79bb3b0bb1634339c0ae85b1476705"
+    },
+    {
+      "path": "scripts/test-audio-lifecycle.swift",
+      "bytes": 4533,
+      "sha256": "529cb90252f51441d10ba87f1c92371f7322212db9a1fb887ced85d27dd232a1"
+    },
+    {
+      "path": "scripts/test-audio-sources.sh",
+      "bytes": 406,
+      "sha256": "2a27fd8d6f295caca9cf7bdef5b4e9321e7e27ade8dba9696bee13058356d231"
+    },
+    {
+      "path": "scripts/test-audio-sources.swift",
+      "bytes": 4411,
+      "sha256": "ff3c4bedcb28df4a59ae93a5c9db89fd674d270375f23656f6be3a969b97496e"
+    },
+    {
+      "path": "scripts/test-audio.swift",
+      "bytes": 1547,
+      "sha256": "0b79b9fd7a557ae87c3010df6fa39756ced5f6a21c3398cc1a7c764ea33c6ec0"
+    },
+    {
+      "path": "scripts/test-automatic-source-order.sh",
+      "bytes": 447,
+      "sha256": "34cf426e632851995ab47385b1fa91422b4a1aa4c6c92a2984f95e7465d4cd4c"
+    },
+    {
+      "path": "scripts/test-automatic-source-order.swift",
+      "bytes": 24687,
+      "sha256": "80b44b8f979172d3e0f1aa1f54eeddd77e912d8d3e24472c129b4f718d8b8a98"
+    },
+    {
+      "path": "scripts/test-background-lifecycle.sh",
+      "bytes": 498,
+      "sha256": "3aca205aea481e70254fe3bb4521b83980127dee00aecd6dbb64e74ab30a35e7"
+    },
+    {
+      "path": "scripts/test-background-lifecycle.swift",
+      "bytes": 5472,
+      "sha256": "db9be30bb025b84e479afada5faf61ab66153e27372d08301d32067fa5b4a155"
+    },
+    {
+      "path": "scripts/test-background-polling.sh",
+      "bytes": 383,
+      "sha256": "909644cb95628fcf647fc94db8cef812f9bfb699d44558a2a847497f538a7b76"
+    },
+    {
+      "path": "scripts/test-background-polling.swift",
+      "bytes": 1054,
+      "sha256": "392c6de7f044651abf0d0b07fbaf067fea0f0f218230414cc6ee8f6720106fea"
+    },
+    {
+      "path": "scripts/test-better-lyrics-source-ids.sh",
+      "bytes": 614,
+      "sha256": "6129b9720f538c4459e39f8532d983dce4a6fbf66dd6563204c18a28f5e5366e"
+    },
+    {
+      "path": "scripts/test-better-lyrics-source-ids.swift",
+      "bytes": 5359,
+      "sha256": "c88bdb82b3495a1d1dc47403d03ad52859c86e848c4636252e086839f30b7931"
+    },
+    {
+      "path": "scripts/test-bitmap-uploads.sh",
+      "bytes": 3962,
+      "sha256": "2f3371b640eeb41db5c8a6fc7557dda2e18f96f14bae220cb64aa57aa3ba9276"
+    },
+    {
+      "path": "scripts/test-bitmap-uploads.swift",
+      "bytes": 15767,
+      "sha256": "9611f178db8f1e34f3b1a3fcfacd3e61f792d718cfcac5d932843b5e24af8a3f"
+    },
+    {
+      "path": "scripts/test-blue-cue-legibility.sh",
+      "bytes": 1303,
+      "sha256": "ddc9011b757996859b430d4d999cd3692dbb93f38c63898e56a68d1c5d75f6aa"
+    },
+    {
+      "path": "scripts/test-blue-cue-legibility.swift",
+      "bytes": 12841,
+      "sha256": "9673154705c48acada89f9263365fbc1f8170c8c83f1c882c93c21e2fab9da6c"
+    },
+    {
+      "path": "scripts/test-blue-lock-designs.sh",
+      "bytes": 1309,
+      "sha256": "8bbac95794693c87bf07a88e16d5e93cb41596a6febedda5e24c8591dd633a6d"
+    },
+    {
+      "path": "scripts/test-blue-lock-designs.swift",
+      "bytes": 14818,
+      "sha256": "a2eba208fa231c640fe405c1699197fc6a6958b4ff238b64f5a28e85020f2fa2"
+    },
+    {
+      "path": "scripts/test-blue-lock-puzzles.sh",
+      "bytes": 1326,
+      "sha256": "c6747f65acb17b2eddefb15e4d49e4bb98574b1b16adadfab5b6e236ba82bbb8"
+    },
+    {
+      "path": "scripts/test-blue-lock-puzzles.swift",
+      "bytes": 8464,
+      "sha256": "ec884caf8da2b0f39058be3dd78f3ad7be790dfa9821b8c10fc47eda6597d356"
+    },
+    {
+      "path": "scripts/test-blue-motion.sh",
+      "bytes": 702,
+      "sha256": "fa62207bba2ab06c1b6ee9c2321415d67bc66123a9ff5003cbd26a19f4132646"
+    },
+    {
+      "path": "scripts/test-blue-motion.swift",
+      "bytes": 6644,
+      "sha256": "afd9217140f0af8045711191c8fe8ca2f86e6e2fcfbbca0e19a5af18f4be5aa8"
+    },
+    {
+      "path": "scripts/test-bridge-memory.py",
+      "bytes": 9297,
+      "sha256": "f609ac3e8789d1665347952fcd42bc8b2f5bf6244634591495bcd3d6b11e5b88"
+    },
+    {
+      "path": "scripts/test-bridge.py",
+      "bytes": 54569,
+      "sha256": "514f4d52d8b933f8786f9a923c66959bbd131a632bda5f176fcd8d649981e48e"
+    },
+    {
+      "path": "scripts/test-browser-loops-1.12.swift",
+      "bytes": 14331,
+      "sha256": "ebdf18af71e5a8f8860d653ddb036fa1922756520349e9a9ea5bd4b9a6d6ba8f"
+    },
+    {
+      "path": "scripts/test-browser-lyrics.sh",
+      "bytes": 478,
+      "sha256": "30360476eddddf39aa47da4f5babcf43b99c78fe51fa8daf9423099bc944aef8"
+    },
+    {
+      "path": "scripts/test-browser-lyrics.swift",
+      "bytes": 16114,
+      "sha256": "a50d868cef66971edfc987620528c84d5f5515041fbe89100c3060cb934eb644"
+    },
+    {
+      "path": "scripts/test-browser-word-art-1.13.swift",
+      "bytes": 17239,
+      "sha256": "1e81f5a2aa04e991f9fe07c64ba3950cbab93e1963b8a783fcd8d75adf06b219"
+    },
+    {
+      "path": "scripts/test-cli-chrome-registration.py",
+      "bytes": 9261,
+      "sha256": "f06e5ae0ce48d2f2c31c5e3dd04538336eb03ad74289319143dcada2671f3ae1"
+    },
+    {
+      "path": "scripts/test-clock.sh",
+      "bytes": 345,
+      "sha256": "8adb1a3292191bd080351a528592e68dd6fc4c6bf9de6fa9e9bfa25f63e01174"
+    },
+    {
+      "path": "scripts/test-clock.swift",
+      "bytes": 10478,
+      "sha256": "6d0ce73ce45ab62a37a01d3bfaf386be23bd94a8e5e2d0a806763b5642d6439f"
+    },
+    {
+      "path": "scripts/test-coalesced-refresh.sh",
+      "bytes": 228,
+      "sha256": "c910a1e353738f76e5d475cf6c3c6f3b463bf9f1fcf7c2a95264716350e8432f"
+    },
+    {
+      "path": "scripts/test-coalesced-refresh.swift",
+      "bytes": 1289,
+      "sha256": "335b7ba78df332cab76265492724f0755d5494a6f0906f4577346ad563fb31d5"
+    },
+    {
+      "path": "scripts/test-constellation-transition.sh",
+      "bytes": 1278,
+      "sha256": "07f3f4508001314963b0ba45543c8b298a29a8eb9166c9f2fe7bafc78804d7f2"
+    },
+    {
+      "path": "scripts/test-constellation-transition.swift",
+      "bytes": 7612,
+      "sha256": "1a15511c855e71eb688f71493b31ecf238ba4cfb9a74fb257e95823e3133d424"
+    },
+    {
+      "path": "scripts/test-design-settings.sh",
+      "bytes": 2148,
+      "sha256": "e9344287e5187fddfbca21e3deb8f0a0970a143eed8fe6c1aaa5076bca1a0c3f"
+    },
+    {
+      "path": "scripts/test-design-settings.swift",
+      "bytes": 11773,
+      "sha256": "c8d6efa85a43d514557f14d7ac1de53dbf2733f4e9570c2b4e377d98dba40073"
+    },
+    {
+      "path": "scripts/test-design-wiring.sh",
+      "bytes": 2340,
+      "sha256": "a8e9d55e346e6ea3024f2c42d5d0bfb5a12b225bb50f94787d158d65ae7f0579"
+    },
+    {
+      "path": "scripts/test-design-wiring.swift",
+      "bytes": 27551,
+      "sha256": "fb29c57d3d2d0b4b68b96e5f99070d10e75fca6a4f0742705f4ef0adacb3763d"
+    },
+    {
+      "path": "scripts/test-desktop-layout.sh",
+      "bytes": 1911,
+      "sha256": "ae594f5c7238263e9aa37d6c52774f43104cd4496571947a14660d761bf96534"
+    },
+    {
+      "path": "scripts/test-desktop-layout.swift",
+      "bytes": 7090,
+      "sha256": "27dca0501e27e4f326e12a7889912c6e9531da823011a79d167ecc4160e3cb52"
+    },
+    {
+      "path": "scripts/test-display-lyric-mode.sh",
+      "bytes": 1401,
+      "sha256": "91c46faa5220357d39cf44903e741a37d0e198b586f7c8313c77f18b0a52c7f6"
+    },
+    {
+      "path": "scripts/test-display-lyric-mode.swift",
+      "bytes": 29363,
+      "sha256": "62d12fe0865da4176c5fcb27bafb391887e62bbc159f8b7b2833623c836a94cb"
+    },
+    {
+      "path": "scripts/test-display-mode-ui.sh",
+      "bytes": 973,
+      "sha256": "9487ab25747c41bcc8cf538eee1562f0938a9f5f3d5890a088aaae28e8488029"
+    },
+    {
+      "path": "scripts/test-display-mode-ui.swift",
+      "bytes": 9604,
+      "sha256": "c32533069e0a2db717438f253e248a3c5f723c769cfd5f066b15123814de678b"
+    },
+    {
+      "path": "scripts/test-display-profile-sharing.sh",
+      "bytes": 2438,
+      "sha256": "de5003d918e0c45e9144676936ea0797e47832797acb08411a9f25cad9c959d9"
+    },
+    {
+      "path": "scripts/test-display-profile-sharing.swift",
+      "bytes": 10405,
+      "sha256": "db81d2b0a8371585e3b33fa9a291180e2c1a62e5d0a8d6f4ef70c8520543afa5"
+    },
+    {
+      "path": "scripts/test-display-refresh.sh",
+      "bytes": 1367,
+      "sha256": "5c8782558051da50a5448184924eec32633f13c2282d37eb17ff7e75fd45f84f"
+    },
+    {
+      "path": "scripts/test-display-refresh.swift",
+      "bytes": 15787,
+      "sha256": "2d8dfe9220bc9622cd3ab4e98f86c1c6d130a166290714610cafcf196a3cd0c5"
+    },
+    {
+      "path": "scripts/test-displays.sh",
+      "bytes": 1789,
+      "sha256": "a1d44257872eaf2d07e72c2b019c9c343d56baa4cdd22bdca43e7a9c6c0b35b4"
+    },
+    {
+      "path": "scripts/test-displays.swift",
+      "bytes": 15460,
+      "sha256": "257a6d686e57c0e13cce47ea268d59b0906d6d15ab1fcd2092452cd3569002a5"
+    },
+    {
+      "path": "scripts/test-editorial-scenes.sh",
+      "bytes": 1215,
+      "sha256": "63ab7cf5cda28aa316cfbdae203e61edc1ea9284252b01a0cfb03a13d8055ee6"
+    },
+    {
+      "path": "scripts/test-editorial-scenes.swift",
+      "bytes": 6266,
+      "sha256": "cffdd3814c3bb38fef5e2a889a2fc94d13e14ce4a7480ad0281a29bf043a79bd"
+    },
+    {
+      "path": "scripts/test-hinata-motion.sh",
+      "bytes": 1947,
+      "sha256": "0d35f01fd8b6d21d5518a2976462c4900dd36c461c1e75a794de622456dda4c0"
+    },
+    {
+      "path": "scripts/test-hinata-motion.swift",
+      "bytes": 19871,
+      "sha256": "01f107025a1defe787e9e545adc511713e2b0ff94b1654bd5d29f5b9385f7d39"
+    },
+    {
+      "path": "scripts/test-immersive-layout.sh",
+      "bytes": 1959,
+      "sha256": "69711d686484b638d3695c0384b80c066e042648c8440711c623722f601d8a85"
+    },
+    {
+      "path": "scripts/test-immersive-layout.swift",
+      "bytes": 16047,
+      "sha256": "3d6ca895234f3c51969a42fd82004c90a3bfc87a2d65c195e824c0a94eb3a61e"
+    },
+    {
+      "path": "scripts/test-inactive-player-expansion.sh",
+      "bytes": 1439,
+      "sha256": "8b8fec3c94347c2c91ca87fd73451665b712ea4d8ef087f7e7c03353b05b9bb7"
+    },
+    {
+      "path": "scripts/test-inactive-player-expansion.swift",
+      "bytes": 9587,
+      "sha256": "e74664ed635f18524409978fc6682abfba3a685b0fe57fa0f2dc87992e5c23be"
+    },
+    {
+      "path": "scripts/test-light-background.sh",
+      "bytes": 744,
+      "sha256": "34d18332220f03df247aa1cbb6e3fc370a1fe930198e8184afb5ffe951fed04d"
+    },
+    {
+      "path": "scripts/test-light-background.swift",
+      "bytes": 6393,
+      "sha256": "f8323d1a1d054f5a548330464d1b3ace1b409f7513932f2aa465de12ebddb3a4"
+    },
+    {
+      "path": "scripts/test-light-color-source.sh",
+      "bytes": 815,
+      "sha256": "660427d8c08057f26ca77a6f5050f2f24009f7e202a65826e8cfeedc22ce6de4"
+    },
+    {
+      "path": "scripts/test-light-color-source.swift",
+      "bytes": 22268,
+      "sha256": "3169132ea6c59c85bf806175632cc3ed2482bc6db1a789a1e907c2ddf023f21a"
+    },
+    {
+      "path": "scripts/test-live-presentation.sh",
+      "bytes": 1055,
+      "sha256": "dad741b5d36e573f035fbbf5906af1b8876eb0e7b7c3d136897934864f7e16f7"
+    },
+    {
+      "path": "scripts/test-live-presentation.swift",
+      "bytes": 5631,
+      "sha256": "4daabc27cb39e649041b66c85bae214cd20d9e5eef7ef730a74775962c345efa"
+    },
+    {
+      "path": "scripts/test-live-sync.py",
+      "bytes": 9587,
+      "sha256": "e5ec53d6d5ccb1f522a5f6b9448b11ca4445c687ebe0130832d45f252e9ad8fa"
+    },
+    {
+      "path": "scripts/test-lock-controls.sh",
+      "bytes": 1810,
+      "sha256": "fcd0bf005f620d71e5c04c7de252cbff10cc2210f637d873e0fe4ed8630f3df7"
+    },
+    {
+      "path": "scripts/test-lock-controls.swift",
+      "bytes": 55814,
+      "sha256": "1231a0b413089d4e0fdeda8b8462d0268c700cdefdc7c61b3e9137c40b115dac"
+    },
+    {
+      "path": "scripts/test-lock-layering.sh",
+      "bytes": 1819,
+      "sha256": "1188ac7db0697dc8f227ff0ddd991b14af31cb504b2d21881cffba85a7272ae0"
+    },
+    {
+      "path": "scripts/test-lock-layering.swift",
+      "bytes": 11329,
+      "sha256": "4883b9fc2457205a4de6a517b6f1e80fd125a948ed6388e8419bd35d31f2548b"
+    },
+    {
+      "path": "scripts/test-lock-playback.sh",
+      "bytes": 958,
+      "sha256": "7ad5611f4d3f5575de93db7f1d0f3f6a0b04fe2ec95c1e320d1f37c88f3508a1"
+    },
+    {
+      "path": "scripts/test-lock-playback.swift",
+      "bytes": 9857,
+      "sha256": "76bd8eac79b9cf53dd6a3e0079dfdf905417101cee151c458175c9b36d5904db"
+    },
+    {
+      "path": "scripts/test-lock-source-badge.sh",
+      "bytes": 1872,
+      "sha256": "59d991a6f32146cf4118138bcc2c754748a8ba5ed62c7fa45193728af8b70453"
+    },
+    {
+      "path": "scripts/test-lock-source-badge.swift",
+      "bytes": 21961,
+      "sha256": "ec915086b767afd7c95cd62067469af4217df3487d938c0b4a4f651dec8baf1b"
+    },
+    {
+      "path": "scripts/test-lyric-art-variants.sh",
+      "bytes": 1725,
+      "sha256": "3324e261b811569ef1f81c9a6e6ff61e8ad4f3c96d1d54596876ea8bfa180ee7"
+    },
+    {
+      "path": "scripts/test-lyric-art-variants.swift",
+      "bytes": 15764,
+      "sha256": "ede073a3efeede89673d5de6bcd740095734c7412bfcb9493ca20be81010b4ec"
+    },
+    {
+      "path": "scripts/test-lyric-backdrops.sh",
+      "bytes": 1477,
+      "sha256": "f7a7b648aa38e5e19b1ede3a569a72da6836761654566e77e399cc2000f64bbf"
+    },
+    {
+      "path": "scripts/test-lyric-backdrops.swift",
+      "bytes": 11880,
+      "sha256": "3008677253cc7e269c94530ecb64ebfecf73ccff0b5ef9f3f47f7e54d8d341a2"
+    },
+    {
+      "path": "scripts/test-lyric-mode-assets.sh",
+      "bytes": 1516,
+      "sha256": "9fa3796fd9f799b1a9ad067cc07c4d1a167c887ea2875692f6bf1456bfc4f9c6"
+    },
+    {
+      "path": "scripts/test-lyric-mode-assets.swift",
+      "bytes": 10250,
+      "sha256": "3b9e534c0faca20a0b10ff60f2aa2122a3514cacfa9f37422bbfb4dabb8cd998"
+    },
+    {
+      "path": "scripts/test-lyric-mode-entry-clipping.sh",
+      "bytes": 1997,
+      "sha256": "170b42625802a24c91c5d8277f74f17c382294e54b97e642dbbb9869ac404b5c"
+    },
+    {
+      "path": "scripts/test-lyric-mode-entry-clipping.swift",
+      "bytes": 15649,
+      "sha256": "9ac00e1ec722ed05ddd1ca6fb7e1d78af607bd976c3471a83b2841ef144a9d08"
+    },
+    {
+      "path": "scripts/test-lyric-mode-focus.sh",
+      "bytes": 1206,
+      "sha256": "f5cc116448c342f44b6623ba9a9705e66d77deaf2a2283462c5950e7cd3e456e"
+    },
+    {
+      "path": "scripts/test-lyric-mode-focus.swift",
+      "bytes": 13067,
+      "sha256": "9861c2ff0b32e5cf6660e5ae701844014f5294597c4b5652fa034711ba11696a"
+    },
+    {
+      "path": "scripts/test-lyric-rest-transition.sh",
+      "bytes": 1438,
+      "sha256": "682413123354426cab5d02e9795a8beb29ecc80328271f8e15bbc394f11aca87"
+    },
+    {
+      "path": "scripts/test-lyric-rest-transition.swift",
+      "bytes": 14543,
+      "sha256": "c3941d4c07cf2a4ca68eecc795ac66fd484feedb0f8c3cd111b991b7fb4fa4ec"
+    },
+    {
+      "path": "scripts/test-lyric-rest.sh",
+      "bytes": 1169,
+      "sha256": "a4b9e2ef50a8ab1d34d162319dfad76156668d3ccf2e8815a923040a72b94602"
+    },
+    {
+      "path": "scripts/test-lyric-rest.swift",
+      "bytes": 14507,
+      "sha256": "6fba157408e3387d82c7793b05f1b62c2e29e1a3c32fd357b55aa6b8366f53f9"
+    },
+    {
+      "path": "scripts/test-lyric-writing.sh",
+      "bytes": 962,
+      "sha256": "7e1f23e8280e1d6bdf985a7cc526ed3a5272ae6a30e996332198d139307ba6f6"
+    },
+    {
+      "path": "scripts/test-lyric-writing.swift",
+      "bytes": 27475,
+      "sha256": "67eacadbfe51e100658eeb49dd25914c784a59aeb5e0d9f729562de2f55760e2"
+    },
+    {
+      "path": "scripts/test-lyrics.sh",
+      "bytes": 413,
+      "sha256": "f5e1ae53d3a1b8ef7db6e7f805412f19ae8a6a6c43e07dc7b6c486c099a2c870"
+    },
+    {
+      "path": "scripts/test-mode-preview.sh",
+      "bytes": 1910,
+      "sha256": "4c21f018153369742b9a829e6fea3c7884d9336ba053c81964655dd6f724e986"
+    },
+    {
+      "path": "scripts/test-mode-preview.swift",
+      "bytes": 7227,
+      "sha256": "53d56db2f4032293499ab2d967c199eabf7c6da6e5bd3ce9df56e8cf2c7050d2"
+    },
+    {
+      "path": "scripts/test-mode-transition.sh",
+      "bytes": 1392,
+      "sha256": "8de989f8ed07551f26d4a4f6e2c54256e455bc88f0a529e836715558cae1bbed"
+    },
+    {
+      "path": "scripts/test-mode-transition.swift",
+      "bytes": 25187,
+      "sha256": "8760a0430e7d49a1150da35bd06a39044717c0b76fc65f2b15677520b8a8bba5"
+    },
+    {
+      "path": "scripts/test-music-app-settings.sh",
+      "bytes": 2754,
+      "sha256": "1e28036636c70c8d3e102b3005ac7dcbb991bbcef8b3c54f4062edb217a445ca"
+    },
+    {
+      "path": "scripts/test-music-app-settings.swift",
+      "bytes": 33807,
+      "sha256": "be96196b79bf789383809f15011d7c40a60717edb2d3304e5dce603700e3961b"
+    },
+    {
+      "path": "scripts/test-music-coordinator.sh",
+      "bytes": 819,
+      "sha256": "f935e29b43af29a1ddf47072a77cd8acb42062f633bb61110d7a144ae294556e"
+    },
+    {
+      "path": "scripts/test-music-coordinator.swift",
+      "bytes": 42906,
+      "sha256": "a76c14a0a6fcbf222a1f14990bf9cddd90ab42a8cf7ebe41f13af419c9a7b992"
+    },
+    {
+      "path": "scripts/test-music-playback-router.sh",
+      "bytes": 432,
+      "sha256": "a8a24b5be7a1ebfae7441a29352f748494af420829024c239383f765391a27a2"
+    },
+    {
+      "path": "scripts/test-music-playback-router.swift",
+      "bytes": 19655,
+      "sha256": "4f61b3f110e7c2d1b15877f5ba6b7425e40eeb5b5c07fa5798fdc080c440496d"
+    },
+    {
+      "path": "scripts/test-music-setup-installer.sh",
+      "bytes": 346,
+      "sha256": "bfd12726a1ce371cb9aec675c833977bb31655b84587490f31b05b05689c2482"
+    },
+    {
+      "path": "scripts/test-music-setup-installer.swift",
+      "bytes": 6301,
+      "sha256": "417b6e2b4910f3dab3e04b7b947056d1232a7d34b92b3da9521b2beb525c4eea"
+    },
+    {
+      "path": "scripts/test-naruto-line-motion.sh",
+      "bytes": 1298,
+      "sha256": "34f56804a762a42158d6fd6f1271fbfed882b57bd4777cdfbb266b6a3ca184fb"
+    },
+    {
+      "path": "scripts/test-naruto-line-motion.swift",
+      "bytes": 5426,
+      "sha256": "4ae262e3dae81096f4e35b960186e849df9222bd9c374921227a7fed055aa55f"
+    },
+    {
+      "path": "scripts/test-naruto-optimized-motion.sh",
+      "bytes": 1301,
+      "sha256": "426c7f9405688eaf8c62d7b557765c8541ed912c984102e3c9debc9c5708f933"
+    },
+    {
+      "path": "scripts/test-naruto-optimized-motion.swift",
+      "bytes": 6493,
+      "sha256": "b7f1894664f379e9b879986c1a11cd4e1d92afa351901cf00be9665128e6e6f7"
+    },
+    {
+      "path": "scripts/test-naruto-rendering.sh",
+      "bytes": 1253,
+      "sha256": "6cfe7ea44a14914ffce57d9df6bf67a1a0fab2f3e9c965a35b6b0272e3fdd188"
+    },
+    {
+      "path": "scripts/test-naruto-rendering.swift",
+      "bytes": 4848,
+      "sha256": "6f30ddd3fb6749c413f73ce53a18853c370546214a68982f0bf0e364e962b6ca"
+    },
+    {
+      "path": "scripts/test-native-lyric-rest.sh",
+      "bytes": 1296,
+      "sha256": "22aafe472814781cab1cd762960ddb7baf015779259dc15707fe82b26a116fed"
+    },
+    {
+      "path": "scripts/test-native-lyric-rest.swift",
+      "bytes": 8553,
+      "sha256": "45fafbc102ccf8da0b75fc3734309046985f1205a43068a110067d97a32dfe59"
+    },
+    {
+      "path": "scripts/test-native-music-players.sh",
+      "bytes": 435,
+      "sha256": "90ff6a632219cff9945ccc367c9de09eecb620e00d3f09cd98bcd522a98bced9"
+    },
+    {
+      "path": "scripts/test-native-music-players.swift",
+      "bytes": 17804,
+      "sha256": "4ad62660a8226c47b0b81d99a19ce435ed2e920afd87510819950a8b4dc0360a"
+    },
+    {
+      "path": "scripts/test-native-word-motion.sh",
+      "bytes": 1298,
+      "sha256": "15d9047b344917151a5c352bbeb3ed3c54d8ce94560255178f580c21dd349727"
+    },
+    {
+      "path": "scripts/test-native-word-motion.swift",
+      "bytes": 6705,
+      "sha256": "d2255d7a2f9f1f32ea02de3097b15a42ca587d4d7e2d8ac74d7e486ed35a5ae6"
+    },
+    {
+      "path": "scripts/test-native-youtube-lyrics.sh",
+      "bytes": 532,
+      "sha256": "2c620610077adf4cd90025f560e29700c7630fbdf43407514902ce7d57308d8b"
+    },
+    {
+      "path": "scripts/test-native-youtube-lyrics.swift",
+      "bytes": 16789,
+      "sha256": "310aeffdbd51a5ef9d425aecb85c85446460420f84a86f3c882d8b27ade822e5"
+    },
+    {
+      "path": "scripts/test-now-playing-layout.sh",
+      "bytes": 2728,
+      "sha256": "3b8901a8a9ed633374e719191ebb3945ccf5ab64b0e345d3d9017dca402cf1b5"
+    },
+    {
+      "path": "scripts/test-now-playing-layout.swift",
+      "bytes": 16874,
+      "sha256": "f491dae8dead214211d320b6d014742528bfafb16262b911b2cda3dd9dedbc12"
+    },
+    {
+      "path": "scripts/test-perimeter-light.sh",
+      "bytes": 532,
+      "sha256": "513a04bd1ff301e15d2a999e899f476c4d171862796b9349a27be539cb7ccc52"
+    },
+    {
+      "path": "scripts/test-perimeter-light.swift",
+      "bytes": 10324,
+      "sha256": "8b367ef09bf5663c6732953a452f5eb375cf78f536e21c879ad056337089168d"
+    },
+    {
+      "path": "scripts/test-personal-data.py",
+      "bytes": 26935,
+      "sha256": "6284825f66774127537bb050b63c8bfbc93be3716b801b2ad8b4c0859dc0ab7b"
+    },
+    {
+      "path": "scripts/test-platform-lyric-proof.sh",
+      "bytes": 618,
+      "sha256": "311f421aa45a211cb0bfa54539fb6c5a9e1dcdda6196fe3f02367ec37088faed"
+    },
+    {
+      "path": "scripts/test-platform-lyric-proof.swift",
+      "bytes": 13321,
+      "sha256": "64036497e4fbefe44843f0ec6743ddf88d1e3300495580dbbf88606700a6b74e"
+    },
+    {
+      "path": "scripts/test-playback-lifecycle.sh",
+      "bytes": 1068,
+      "sha256": "e77650210364fffc23d4848eda46a106d401e5fe8c1266d384cbf1d2ffc881b7"
+    },
+    {
+      "path": "scripts/test-playback-lifecycle.swift",
+      "bytes": 20308,
+      "sha256": "fc745ea712e6b9213619a17929ef6a7e99a6b7c5d7fc737985ea8040ac27b13e"
+    },
+    {
+      "path": "scripts/test-preference-galleries.sh",
+      "bytes": 1333,
+      "sha256": "11138a1f8b9d90b2faa178cf0b6a23048b77f06e797331e4996fda52f6ab3f84"
+    },
+    {
+      "path": "scripts/test-preference-galleries.swift",
+      "bytes": 14532,
+      "sha256": "08ad9779c31190d863214b87a404d30728758a257884b5a46af9c14513cc280b"
+    },
+    {
+      "path": "scripts/test-presentation.sh",
+      "bytes": 926,
+      "sha256": "3453fba61eda62937d481d5d4daaef65d57f39620822b99fc8be53294ff4c1a6"
+    },
+    {
+      "path": "scripts/test-presentation.swift",
+      "bytes": 10233,
+      "sha256": "fb414d84c49d0625aaf8c02b8b922f0cc97182676e74b122e4369ff4d2792729"
+    },
+    {
+      "path": "scripts/test-preview-clock-lifecycle.sh",
+      "bytes": 1598,
+      "sha256": "8397e47e41440c4cb4a443013475f64b4ce7cd8b93a66a6a469dce246b52c516"
+    },
+    {
+      "path": "scripts/test-preview-clock-lifecycle.swift",
+      "bytes": 9003,
+      "sha256": "1eb5b6dc8abde8603bb88a143409f78dfef69a658dedc1fbacfdbaee5020d903"
+    },
+    {
+      "path": "scripts/test-project-harness.py",
+      "bytes": 2557,
+      "sha256": "bc22fc03fd6b1796a40b0785d95dfc8e7b33be64d8d6f273702dc987f6ebb187"
+    },
+    {
+      "path": "scripts/test-project.py",
+      "bytes": 6316,
+      "sha256": "26de844d82c90c3c4e5a7cd8cd42f2c040e9a935474d0bf9550f3cd239546ed0"
+    },
+    {
+      "path": "scripts/test-punk-legibility.sh",
+      "bytes": 709,
+      "sha256": "1485f5f9cf4c466f8291c3c4df2b6dd68952561e158ea4ae63804f2991edbd11"
+    },
+    {
+      "path": "scripts/test-punk-legibility.swift",
+      "bytes": 7075,
+      "sha256": "769dcf5c3256e03e218c9e24815973c53fc5c05f54911cd7dee3392e8a4b58bf"
+    },
+    {
+      "path": "scripts/test-qrc-parser.sh",
+      "bytes": 231,
+      "sha256": "2d524017e9ae7a9edf2b9bb80bf3db00b60a7611554d1c97319eab36cb8e4435"
+    },
+    {
+      "path": "scripts/test-qrc-parser.swift",
+      "bytes": 4855,
+      "sha256": "e299e145b3448a0fa5656f15ef7faf252e9426543348426de7acfc99750591c7"
+    },
+    {
+      "path": "scripts/test-raster-motion-audit.sh",
+      "bytes": 2041,
+      "sha256": "3ae30f7365a59b312e36a38ceb8335aeaccb80675b61c3ccaca6e22fbf98cc12"
+    },
+    {
+      "path": "scripts/test-raster-motion-audit.swift",
+      "bytes": 10765,
+      "sha256": "adf1f0443606c94e1b86ee865355314d92ba6ed749e81f5140a6c24852eedde5"
+    },
+    {
+      "path": "scripts/test-release-payload.py",
+      "bytes": 2427,
+      "sha256": "5f964bbe4dd43bd36d6773575130d81af438242b7b778b3668432c677e1d3af2"
+    },
+    {
+      "path": "scripts/test-release-ui.sh",
+      "bytes": 796,
+      "sha256": "a0a05475a104c41f2d764abb28e00bf53c58106910913cc627eabf5d53e51729"
+    },
+    {
+      "path": "scripts/test-release-ui.swift",
+      "bytes": 18374,
+      "sha256": "28b29898fa0613639318ca40f6caa3e1851c1589a3ed8019206f2d1b948b6fc8"
+    },
+    {
+      "path": "scripts/test-render-quality.sh",
+      "bytes": 1307,
+      "sha256": "508492e833bc1fe555834dfa061b696fd94d2c28e6982fb8d46d238e2e88f7dd"
+    },
+    {
+      "path": "scripts/test-render-quality.swift",
+      "bytes": 83547,
+      "sha256": "481434c53523add9549c9a7513ec6fce70cf2ddb694f5c4051ef01c580f1f98f"
+    },
+    {
+      "path": "scripts/test-romanization.sh",
+      "bytes": 408,
+      "sha256": "709154ff651e02bc898eaec2f5bccc5634e6cdde109bac3ad585a830b0b5159d"
+    },
+    {
+      "path": "scripts/test-romanization.swift",
+      "bytes": 10957,
+      "sha256": "86b1b1c6004e058d18f46921565da8572f8c652be2a0a2fcfcc71213cd6796e1"
+    },
+    {
+      "path": "scripts/test-row-metric-cache.sh",
+      "bytes": 1264,
+      "sha256": "b440a4fa7e471a7ae14c2073d5f65adfc2fbd32fdb9970e9503820ff59f63533"
+    },
+    {
+      "path": "scripts/test-row-metric-cache.swift",
+      "bytes": 7425,
+      "sha256": "221c8d6447de699bdc0150c41b2ade754ef768c45c069ba69961c64da3c2bd2f"
+    },
+    {
+      "path": "scripts/test-safari-players.sh",
+      "bytes": 692,
+      "sha256": "681f47e44a842da7948945a4f1f9ecd6136749dd6ee2c3d2820ceea5caa3017a"
+    },
+    {
+      "path": "scripts/test-safari-players.swift",
+      "bytes": 25136,
+      "sha256": "810e6f8044c43971d87559a677b0a3d6aa85c669ea279a0f70b8ae5a92ac356d"
+    },
+    {
+      "path": "scripts/test-scene-compositions.sh",
+      "bytes": 2147,
+      "sha256": "f5e47e9259e0254b0bb999c92cc73912ea0a56179e78a3bfdf8818d0efa0731c"
+    },
+    {
+      "path": "scripts/test-scene-compositions.swift",
+      "bytes": 12679,
+      "sha256": "b1cbd16fab03fe9137bcf381c07a046436aa957224a6721884c0121a3a507af1"
+    },
+    {
+      "path": "scripts/test-scene-refinements.sh",
+      "bytes": 715,
+      "sha256": "4c0918f927bdd7f6b69b4049d6e46b9a1da9dbbf8475fe6b94e884f70a8ee5cf"
+    },
+    {
+      "path": "scripts/test-scene-refinements.swift",
+      "bytes": 8672,
+      "sha256": "fa43ed070b2fb6bcae82ab030b1d23d0e73e198e64845ddb88d8b8432207d899"
+    },
+    {
+      "path": "scripts/test-scene-wallpapers.sh",
+      "bytes": 2440,
+      "sha256": "48b7b466f0d3174541211f584318e034eb1e5eeb712ca920c17494abdea6b967"
+    },
+    {
+      "path": "scripts/test-scene-wallpapers.swift",
+      "bytes": 17889,
+      "sha256": "9be99b8b4cc7815801d40ee06324858bd5da324d322253c668492df4806b25fe"
+    },
+    {
+      "path": "scripts/test-settings-workbench.sh",
+      "bytes": 2747,
+      "sha256": "2901982c5959b7fa6054d29d563248731586244509a4042ad6d7e5d9ae413525"
+    },
+    {
+      "path": "scripts/test-settings-workbench.swift",
+      "bytes": 21277,
+      "sha256": "50b2632233bbded19987d798c6061c5f6bbca4d60e05117c841cd84217485eed"
+    },
+    {
+      "path": "scripts/test-setup-installer.sh",
+      "bytes": 340,
+      "sha256": "f1c09af9bf35d84d9cf72ea2dc704d80cf443796e230fe1963504bc84c5c2cf8"
+    },
+    {
+      "path": "scripts/test-setup-installer.swift",
+      "bytes": 11118,
+      "sha256": "fd8c00a5cd495e2dd8432369ed0b94ffddffeea7045392a606c4161d28d8513f"
+    },
+    {
+      "path": "scripts/test-source-capabilities.sh",
+      "bytes": 892,
+      "sha256": "313af35c1f0b6267d1e71f23bc2529ba3c344f0d4dd2c5269852462e434eee36"
+    },
+    {
+      "path": "scripts/test-source-capabilities.swift",
+      "bytes": 7873,
+      "sha256": "e43b05682b29022ae0732c183e72bdad55a5be765630cbc6fc20a986e31b1e5d"
+    },
+    {
+      "path": "scripts/test-source-policies.sh",
+      "bytes": 424,
+      "sha256": "5f2d10bbd29d0919a30a176c54e3e348b747607ce83e0c957e25812ff72bc5ca"
+    },
+    {
+      "path": "scripts/test-source-policies.swift",
+      "bytes": 29192,
+      "sha256": "d117054e31af9d74a0e0006aba7c25ace0591b3c14b213f8d01fd5e25909bf12"
+    },
+    {
+      "path": "scripts/test-source-report-integration.sh",
+      "bytes": 1212,
+      "sha256": "54e1baaae5fa56d03baa57ac6449b1ab9fa96fbe5b7aefec879b326e014e9655"
+    },
+    {
+      "path": "scripts/test-source-report-integration.swift",
+      "bytes": 28356,
+      "sha256": "f67eda1be690c4ee7f5eca9c5d8e8895b48aa45ff0b8193f7ad363a6ddd98670"
+    },
+    {
+      "path": "scripts/test-source-report.sh",
+      "bytes": 432,
+      "sha256": "48927a910b4be7d4eacbfc36c53dc49c2abbfdac46cb04b3a85e1f5afcfac1d2"
+    },
+    {
+      "path": "scripts/test-source-report.swift",
+      "bytes": 18905,
+      "sha256": "a2f6baeb863a3665e4a9e8f1ef128f9da8908e8a5f1b1b5960c6dd373796fc30"
+    },
+    {
+      "path": "scripts/test-status-menu.sh",
+      "bytes": 499,
+      "sha256": "b7191a6d9c39850d093daac2795a8c05fe19f57b17a2a89994ec52fbe39927fc"
+    },
+    {
+      "path": "scripts/test-status-menu.swift",
+      "bytes": 11331,
+      "sha256": "535466fd69f76afa9eb22994b749215aa0ed583cf6d934a10dfda6c3e1c870fa"
+    },
+    {
+      "path": "scripts/test-style-compositions.sh",
+      "bytes": 718,
+      "sha256": "b4864271a1a303763c3381649ed99adb24aa710f532eb4181b029c742f71f659"
+    },
+    {
+      "path": "scripts/test-style-compositions.swift",
+      "bytes": 7423,
+      "sha256": "34ee16865c4aa065973af4283e01adaaf119a50236c74122122574dbf6fc11b2"
+    },
+    {
+      "path": "scripts/test-style-directions.sh",
+      "bytes": 712,
+      "sha256": "454b0f7a5139345d8ca3f832e4849f9059208e585639dcddc429e23bb72a9a9b"
+    },
+    {
+      "path": "scripts/test-style-directions.swift",
+      "bytes": 7418,
+      "sha256": "231ba3017622ecf412489f24c95a0efb19cfb50ce4bc7d8d82dae42cfb8521fb"
+    },
+    {
+      "path": "scripts/test-style-entry.sh",
+      "bytes": 1333,
+      "sha256": "a4430d3b4d4d17c18bfa47cb0d4d868a11f5d3d8a3074b13d7d7c3e421e5a2bd"
+    },
+    {
+      "path": "scripts/test-style-entry.swift",
+      "bytes": 4114,
+      "sha256": "7c3e388f5dc1b587147dcbce5fc7787af252fba387582388f9b556a6d3a1e76b"
+    },
+    {
+      "path": "scripts/test-style-handoff.sh",
+      "bytes": 708,
+      "sha256": "8d8d5bb1ba4f4664172384b6355a1b204726ddb67da3f4a90f605e61371b5ec2"
+    },
+    {
+      "path": "scripts/test-style-handoff.swift",
+      "bytes": 11659,
+      "sha256": "8c85e0c29519c50fdc839f41e51bb5337bcdd20e14dfdeca54460cc983883139"
+    },
+    {
+      "path": "scripts/test-supplied-readings.sh",
+      "bytes": 588,
+      "sha256": "69d8d8f5606c801cfe3b24f6f2c8b06df34ceb259f3041cc8aa9654ff917eeec"
+    },
+    {
+      "path": "scripts/test-supplied-readings.swift",
+      "bytes": 16155,
+      "sha256": "608da1561f3cfe33ed90011e29cca2a538bcc0a35fe4a5fa724176143365c76d"
+    },
+    {
+      "path": "scripts/test-theme-clock-polish.sh",
+      "bytes": 2699,
+      "sha256": "6dc2c844985e82bf751168b14ce049ff0bd5eceb8cfb4db49c90f89f09c845d9"
+    },
+    {
+      "path": "scripts/test-theme-clock-polish.swift",
+      "bytes": 12746,
+      "sha256": "46c01b5163ef5dece2323d5a9408ff3517a64d80b62071908b9a3a9dfe3675ec"
+    },
+    {
+      "path": "scripts/test-theme-illustrations.sh",
+      "bytes": 3958,
+      "sha256": "09d4ab6ab5a591d4734d870aa58dd313ce6d15d4f610f6a2c7f0303641094bc9"
+    },
+    {
+      "path": "scripts/test-theme-illustrations.swift",
+      "bytes": 23808,
+      "sha256": "9c41a9f1a3f377c26974d8eb373ccf3def2cf836333467a2e9cf1bcc5854bda7"
+    },
+    {
+      "path": "scripts/test-theme-interactions.sh",
+      "bytes": 265,
+      "sha256": "e584634429fdfe64f3e13e74a4729bfa0017c86331adf76f2fc58f2e3e4b8c88"
+    },
+    {
+      "path": "scripts/test-theme-interactions.swift",
+      "bytes": 113785,
+      "sha256": "08f12f8705172c04b8032d20034d15b439adeab9f45f11a6a5faa3685a73e72a"
+    },
+    {
+      "path": "scripts/test-theme-motion.sh",
+      "bytes": 238,
+      "sha256": "b1b0650b20ae168d163ea9cffa818ca6dde9476bb22ec5ce61f73c730f8f2580"
+    },
+    {
+      "path": "scripts/test-theme-motion.swift",
+      "bytes": 28715,
+      "sha256": "c15a51be3868bd6a155669b6e45641d6151b56f90d4e897213d34c8ebd7e1876"
+    },
+    {
+      "path": "scripts/test-theme-ocr.swift",
+      "bytes": 3835,
+      "sha256": "1201d3f89b4ecd5c92648675795af9f2f5c1b02d227bfa702a86b1cc67a018dd"
+    },
+    {
+      "path": "scripts/test-theme-workbench.sh",
+      "bytes": 4449,
+      "sha256": "150528fa93c5a8fb8267a39eebf54ad39d6131671c3a5756298e0bafadb37ab8"
+    },
+    {
+      "path": "scripts/test-theme-workbench.swift",
+      "bytes": 27309,
+      "sha256": "35f45cc1805ae3f83223a57721ff3619c07b61c5c736d2a9213a2a413fe19f2c"
+    },
+    {
+      "path": "scripts/test-themed-scenes.sh",
+      "bytes": 732,
+      "sha256": "4a4151e33d9b8cb263da3674d6b98ae15fea8f38d93e4630b598b668bf74e60e"
+    },
+    {
+      "path": "scripts/test-themed-scenes.swift",
+      "bytes": 8000,
+      "sha256": "f70d338681fac01f915e1a98dc0d470079aec7264b70afda1fbe7c419611a1cb"
+    },
+    {
+      "path": "scripts/test-ttml-word-preservation.sh",
+      "bytes": 459,
+      "sha256": "be054d29d6339e898baf3ff50ec01be96ea48c29c3ba15bc39fdd6ee73a8d771"
+    },
+    {
+      "path": "scripts/test-ttml-word-preservation.swift",
+      "bytes": 6800,
+      "sha256": "010483578ab79f49c0601a959e5f6f57ae7d7dda5e53d14ed58e097fbc9218a8"
+    },
+    {
+      "path": "scripts/test-ui-previews.sh",
+      "bytes": 2422,
+      "sha256": "76296af8489bfc7941f7185e2c40b0ab828dea251e8230b762e4b6a79cb0c8c7"
+    },
+    {
+      "path": "scripts/test-ui-previews.swift",
+      "bytes": 32336,
+      "sha256": "2c7edb5f8061ed1e2d26a0f5ef152c8c11044f8c4c8fec7768754762d6ab2784"
+    },
+    {
+      "path": "scripts/test-ui-responsiveness.sh",
+      "bytes": 3090,
+      "sha256": "018bf63d7f1500e511f735ae1af15b2749812debe6d878216945419ed0b5f190"
+    },
+    {
+      "path": "scripts/test-ui-responsiveness.swift",
+      "bytes": 35890,
+      "sha256": "3846e82567f8ad11ac74e2a225f84a619ccd2774cad87a38733895976d6e8d8d"
+    },
+    {
+      "path": "scripts/test-wallpaper-categories.sh",
+      "bytes": 2501,
+      "sha256": "54d6c55374af33ba016fba199ba3d6bc64522c4701f13b8ffd72d9bdcdabec01"
+    },
+    {
+      "path": "scripts/test-wallpaper-categories.swift",
+      "bytes": 6925,
+      "sha256": "f601ead29c0cb2faf1a4b04b4e28152ee4ad6dbe0ffc065fff2836222dafc64c"
+    },
+    {
+      "path": "scripts/test-wallpaper-complements.sh",
+      "bytes": 2154,
+      "sha256": "40efe8dffe9e07e6ab5cf9d1790ca8802a48d0aae5bda2ebcbab7c4818925f49"
+    },
+    {
+      "path": "scripts/test-wallpaper-complements.swift",
+      "bytes": 10542,
+      "sha256": "a41066d8afd597d94c19ab52a9bb2e5043c1399b45f0072fd4cdfb77eed08cec"
+    },
+    {
+      "path": "scripts/test-wallpaper-filters.sh",
+      "bytes": 3148,
+      "sha256": "5ef0b123ba7aaf4ce661f88f6d420e37c139276a4450828771e62a9aaca7237e"
+    },
+    {
+      "path": "scripts/test-wallpaper-filters.swift",
+      "bytes": 37449,
+      "sha256": "72846ffd268ea7ee22c79fe02a5fd9a08db181ec47feaee6d4d3694e0a681b66"
+    },
+    {
+      "path": "scripts/test-wallpaper-variants.sh",
+      "bytes": 1679,
+      "sha256": "1882ded9361813ad8a452395aa6d60265eea74c94b88cf0189289fc7d14aaaad"
+    },
+    {
+      "path": "scripts/test-wallpaper-variants.swift",
+      "bytes": 8901,
+      "sha256": "a7da64bbf56acb9f3e9251c4101286c842a28c869173ca9369ba37ca4a81a7fe"
+    },
+    {
+      "path": "scripts/test-wave-perimeter.sh",
+      "bytes": 1097,
+      "sha256": "18900fce73f35a3fffbd9bf560dcf7ec30a33c879a323eb9f81124dac97a536b"
+    },
+    {
+      "path": "scripts/test-wave-perimeter.swift",
+      "bytes": 11178,
+      "sha256": "89d3f0accf3b43ef4db90e15e3ea4605448d59cfe3ff18be0184de8249603f32"
+    },
+    {
+      "path": "scripts/test-wave-variants.sh",
+      "bytes": 1074,
+      "sha256": "e51c177b8d676871a15084d39cdfd79e6d131280438570f6949dbb96e8d2d9a2"
+    },
+    {
+      "path": "scripts/test-wave-variants.swift",
+      "bytes": 31290,
+      "sha256": "5c8e8efd113f6de448279d031b44b56e926b7beeba258f83399ee6b295e6cfb2"
+    },
+    {
+      "path": "scripts/test-word-art-1.13.sh",
+      "bytes": 751,
+      "sha256": "8fa4516092700d97c2cd928c59d18c0f660dbe1b9b53a7bd378d13004ea8a47e"
+    },
+    {
+      "path": "scripts/test-word-art-1.13.swift",
+      "bytes": 10368,
+      "sha256": "0515cac5b12baadffdd35c0701f34679b5d0ada8b7eda24ce718ebdf163a61d0"
+    },
+    {
+      "path": "scripts/test-word-art-handoff-1.13.sh",
+      "bytes": 727,
+      "sha256": "6277f7ccceb656ca129883a922c62628e95fee825313031299195154283a224d"
+    },
+    {
+      "path": "scripts/test-word-art-handoff-1.13.swift",
+      "bytes": 6878,
+      "sha256": "ba80c91e54a6595f607db657e34ddd2ae852ab2338bdda9268097f815228159a"
+    },
+    {
+      "path": "scripts/transfer-personal-data.py",
+      "bytes": 30661,
+      "sha256": "67b6a74bc929f2592c6fff74b4809577f6787831b2f12aeb55c4cc396ba5d8ac"
+    },
+    {
+      "path": "scripts/vectorize-hinata.py",
+      "bytes": 5842,
+      "sha256": "554ccdad5760144d9de8b14c18209cad6dac3341d453624358fd09aba572201d"
+    },
+    {
+      "path": "scripts/verify-theme-fonts.py",
+      "bytes": 1798,
+      "sha256": "84e8abc10b49b3b43b86ef8b785dcfbb289ae76f83c0672c5b25a89605b2b303"
+    }
+  ]
+}
